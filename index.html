@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eeeae2">
+  <meta name="description" content="Yifan Kong — Experience Designer. Designing products that make complex things feel clear.">
+  <title>Yifan Kong — Experience Designer</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    :root {
+      --paper: #eeeae2;
+      --ink: #191919;
+      --muted: #77736c;
+      --line: rgba(25,25,25,.2);
+      --orange: #ff5938;
+      --blue: #a8c5ff;
+      --lime: #d6ed78;
+      --white: #faf8f2;
+      --mono: "DM Mono", monospace;
+      --sans: "Space Grotesk", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .site-shell { width: min(1440px, 100% - 64px); margin: 0 auto; }
+    .mono { font: 11px/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+    .topbar {
+      height: 76px; display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .wordmark { font-size: 18px; font-weight: 700; letter-spacing: -.06em; }
+    .menu-button {
+      border: 1px solid var(--ink); background: transparent; border-radius: 999px;
+      padding: 11px 18px; cursor: pointer; transition: background .18s ease, color .18s ease;
+    }
+    .menu-button:hover { background: var(--ink); color: var(--paper); }
+    .hero { min-height: 690px; padding: 50px 0 42px; display: flex; flex-direction: column; justify-content: space-between; }
+    .hero-meta { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+    .id-card {
+      display: inline-grid; gap: 7px; padding: 13px 16px; border: 1px solid var(--ink);
+      transform: rotate(-3deg); background: var(--lime);
+    }
+    .id-card strong { font-size: 13px; letter-spacing: .06em; }
+    .id-card span { font: 9px var(--mono); }
+    .hero-note { max-width: 230px; text-align: right; color: var(--muted); }
+    .hero-title {
+      margin: 42px 0 22px; font-size: clamp(76px, 13.2vw, 190px); line-height: .78;
+      letter-spacing: -.105em; font-weight: 700; text-transform: uppercase;
+    }
+    .hero-title span { display: block; }
+    .hero-title .second { text-align: right; padding-right: 3vw; }
+    .hero-title .dot { color: var(--orange); }
+    .hero-bottom { display: grid; grid-template-columns: 1fr 1fr 170px; align-items: end; gap: 28px; }
+    .hero-statement { max-width: 350px; font-size: clamp(20px, 2.2vw, 29px); line-height: 1.12; letter-spacing: -.05em; }
+    .hero-speciality { max-width: 330px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .character {
+      width: 150px; height: 150px; justify-self: end; position: relative;
+      background: var(--orange); border-radius: 48% 52% 44% 56% / 55% 43% 57% 45%;
+      transform: rotate(-12deg); display: grid; place-items: center;
+    }
+    .character:before, .character:after {
+      content: ""; position: absolute; width: 15px; height: 15px; top: 54px;
+      border-radius: 50%; background: var(--ink);
+    }
+    .character:before { left: 47px; }
+    .character:after { right: 47px; }
+    .character-mouth {
+      position: absolute; width: 28px; height: 13px; top: 83px;
+      border-bottom: 3px solid var(--ink); border-radius: 0 0 50% 50%;
+    }
+    .character-orbit { position: absolute; width: 184px; height: 58px; border: 1px solid var(--ink); border-radius: 50%; transform: rotate(32deg); }
+    .section { padding: 110px 0; border-top: 1px solid var(--line); }
+    .section-kicker { display: flex; justify-content: space-between; gap: 20px; color: var(--muted); }
+    .section-heading { margin: 24px 0 42px; font-size: clamp(48px, 8vw, 108px); line-height: .9; letter-spacing: -.085em; font-weight: 600; }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7vw; align-items: end; }
+    .intro-copy { max-width: 650px; font-size: clamp(23px, 3vw, 39px); line-height: 1.12; letter-spacing: -.055em; }
+    .intro-aside { max-width: 330px; color: var(--muted); font-size: 16px; line-height: 1.6; justify-self: end; }
+    .work-intro { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 44px; }
+    .work-intro p { max-width: 430px; color: var(--muted); line-height: 1.6; }
+    .text-link { border-bottom: 1px solid currentColor; padding-bottom: 5px; white-space: nowrap; }
+    .work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .work-card { display: block; min-width: 0; }
+    .work-card:nth-child(2) { margin-top: 100px; }
+    .work-card:nth-child(3) { grid-column: 1 / -1; width: 72%; }
+    .work-art {
+      min-height: 350px; position: relative; overflow: hidden; display: grid; place-items: center;
+      background: var(--blue); transition: transform .25s ease;
+    }
+    .work-card:hover .work-art { transform: translateY(-5px); }
+    .work-card:nth-child(2) .work-art { background: var(--lime); }
+    .work-card:nth-child(3) .work-art { background: #d9b7d7; min-height: 390px; }
+    .art-type { font-size: clamp(40px, 7vw, 90px); font-weight: 700; letter-spacing: -.09em; text-transform: uppercase; position: relative; z-index: 1; }
+    .art-shape { position: absolute; border: 1px solid var(--ink); border-radius: 50%; width: 290px; height: 290px; transform: rotate(-25deg); }
+    .art-shape:after { content: ""; position: absolute; inset: 30px -24px; border: 1px solid var(--ink); border-radius: 50%; transform: rotate(55deg); }
+    .work-card:nth-child(2) .art-shape { width: 210px; height: 310px; border-radius: 48%; transform: rotate(35deg); }
+    .work-card:nth-child(3) .art-shape { width: 340px; height: 170px; border-radius: 0; transform: rotate(-18deg); }
+    .work-info { display: flex; justify-content: space-between; gap: 16px; padding: 15px 0 0; }
+    .work-info h3 { margin: 0; font-size: 22px; letter-spacing: -.05em; }
+    .work-info p { margin: 5px 0 0; color: var(--muted); font: 10px var(--mono); text-transform: uppercase; }
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+    .process-step { padding: 22px 18px 0 0; }
+    .process-step + .process-step { border-left: 1px solid var(--line); padding-left: 18px; }
+    .process-step .number { color: var(--orange); font: 12px var(--mono); }
+    .process-step h3 { margin: 34px 0 12px; font-size: 25px; letter-spacing: -.06em; }
+    .process-step p { max-width: 230px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .contact {
+      background: var(--ink); color: var(--paper); padding: 75px 0 28px;
+      margin-top: 40px;
+    }
+    .contact .section-kicker { color: #aaa69e; }
+    .contact-title { margin: 70px 0 60px; font-size: clamp(76px, 14vw, 190px); line-height: .8; letter-spacing: -.1em; }
+    .contact-bottom { display: flex; justify-content: space-between; align-items: end; gap: 24px; border-top: 1px solid #555; padding-top: 22px; }
+    .contact-email { font-size: clamp(17px, 2vw, 25px); border-bottom: 1px solid #aaa; padding-bottom: 5px; }
+    .footer-note { color: #aaa69e; text-align: right; }
+    .menu-panel {
+      position: fixed; inset: 0; z-index: 5; background: var(--orange); padding: 28px 32px;
+      display: none; flex-direction: column;
+    }
+    .menu-panel.open { display: flex; }
+    .menu-panel-head { display: flex; justify-content: space-between; align-items: center; }
+    .close-button { background: none; border: 1px solid var(--ink); border-radius: 50%; width: 44px; height: 44px; font-size: 22px; cursor: pointer; }
+    .menu-links { display: flex; flex-direction: column; margin: auto 0; }
+    .menu-links a { font-size: clamp(58px, 11vw, 140px); line-height: .95; letter-spacing: -.09em; font-weight: 700; }
+    .menu-contact { font: 12px var(--mono); }
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .4s ease, transform .4s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+    @media (max-width: 760px) {
+      .site-shell { width: min(100% - 36px, 600px); }
+      .hero { min-height: 690px; padding-top: 30px; }
+      .hero-meta { align-items: flex-start; }
+      .hero-note { max-width: 150px; font-size: 9px; }
+      .hero-title { font-size: clamp(62px, 15vw, 112px); margin: 70px 0 42px; }
+      .hero-title .second { text-align: left; padding-left: 7vw; }
+      .hero-bottom { grid-template-columns: 1fr 110px; gap: 20px; }
+      .hero-statement { grid-column: 1 / -1; max-width: 330px; }
+      .hero-speciality { font-size: 13px; }
+      .character { width: 100px; height: 100px; }
+      .character:before, .character:after { width: 10px; height: 10px; top: 36px; }
+      .character:before { left: 31px; } .character:after { right: 31px; }
+      .character-mouth { top: 56px; width: 20px; height: 9px; }
+      .character-orbit { width: 125px; height: 40px; }
+      .section { padding: 75px 0; }
+      .intro-grid { grid-template-columns: 1fr; gap: 25px; }
+      .intro-aside { justify-self: start; }
+      .work-intro { align-items: flex-start; flex-direction: column; }
+      .work-grid { grid-template-columns: 1fr; gap: 35px; }
+      .work-card:nth-child(2), .work-card:nth-child(3) { margin-top: 0; width: 100%; grid-column: auto; }
+      .work-art, .work-card:nth-child(3) .work-art { min-height: 290px; }
+      .process-grid { grid-template-columns: 1fr 1fr; row-gap: 30px; }
+      .process-step:nth-child(3) { border-left: 0; padding-left: 0; }
+      .process-step h3 { margin-top: 22px; }
+      .contact { padding-top: 55px; }
+      .contact-title { margin: 80px 0 55px; }
+      .contact-bottom { align-items: flex-start; flex-direction: column; }
+      .footer-note { text-align: left; }
+      .menu-panel { padding: 22px 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-shell topbar">
+    <a class="wordmark" href="#home">yifan kong<span style="color:var(--orange)">.</span></a>
+    <button class="menu-button mono" id="openMenu" aria-label="Open navigation menu">MENU ↗</button>
+  </header>
+
+  <main>
+    <section class="site-shell hero" id="home">
+      <div class="hero-meta">
+        <div class="id-card">
+          <span>ID / 001</span>
+          <strong>YIFAN KONG</strong>
+          <span>UAL → GSA → ME / 2019—NOW</span>
+          <span>CREATIVE STUDIO.</span>
+        </div>
+        <p class="hero-note mono">Independent designer<br>Working across people,<br>products &amp; systems.</p>
+      </div>
+
+      <h1 class="hero-title"><span>Experience</span><span class="second">Designer<span class="dot">.</span></span></h1>
+
+      <div class="hero-bottom">
+        <p class="hero-statement">Design products that make complex things feel clear.</p>
+        <p class="hero-speciality">Specialising in UX/UI, Service Design, Brand Design and AI Interaction opportunities.</p>
+        <div class="character" aria-label="Abstract cartoon character"><span class="character-orbit"></span><span class="character-mouth"></span></div>
+      </div>
+    </section>
+
+    <section class="site-shell section reveal" id="about">
+      <div class="section-kicker mono"><span>01 / A little about me</span><span>People over pixels</span></div>
+      <div class="intro-grid">
+        <h2 class="section-heading">Making the<br>complex feel<br>human<span style="color:var(--orange)">.</span></h2>
+        <div>
+          <p class="intro-copy">I'm a designer who bridges the gap between complex systems and human understanding. I create experiences that are not just usable, but meaningful — turning invisible problems into tangible solutions.</p>
+          <p class="intro-aside">I like figuring out why something feels complicated, then finding a simpler way through it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-shell section reveal" id="work">
+      <div class="section-kicker mono"><span>02 / Selected directions</span><span>Research → Design → Impact</span></div>
+      <div class="work-intro">
+        <div><h2 class="section-heading">Selected<br>work<span style="color:var(--orange)">.</span></h2></div>
+        <p>I help businesses turn complex ideas into design that solves real problems. From first sketch to final launch, I stay close to every detail.</p>
+      </div>
+      <div class="work-grid">
+        <a class="work-card" href="mailto:konyifan1@gmail.com?subject=UX%2FUI%20Design%20Portfolio">
+          <div class="work-art"><span class="art-shape"></span><span class="art-type">UX / UI</span></div>
+          <div class="work-info"><div><h3>UX/UI Design</h3><p>Digital products · Interfaces · Systems</p></div><span class="mono">01 ↗</span></div>
+        </a>
+        <a class="work-card" href="mailto:konyifan1@gmail.com?subject=Service%20Design%20Portfolio">
+          <div class="work-art"><span class="art-shape"></span><span class="art-type">Service</span></div>
+          <div class="work-info"><div><h3>Service Design</h3><p>People · Journeys · Experiences</p></div><span class="mono">02 ↗</span></div>
+        </a>
+        <a class="work-card" href="mailto:konyifan1@gmail.com?subject=Visual%20Design%20Portfolio">
+          <div class="work-art"><span class="art-shape"></span><span class="art-type">Visual</span></div>
+          <div class="work-info"><div><h3>Visual Design</h3><p>Identity · Communication · Art direction</p></div><span class="mono">03 ↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="site-shell section reveal" id="approach">
+      <div class="section-kicker mono"><span>03 / How I work</span><span>A thoughtful process</span></div>
+      <h2 class="section-heading">Clarity is a<br>process<span style="color:var(--orange)">.</span></h2>
+      <div class="process-grid">
+        <article class="process-step"><span class="number">01 —</span><h3>Understand</h3><p>I start with people, context and constraints — understanding what users are trying to do and why existing experiences fall short.</p></article>
+        <article class="process-step"><span class="number">02 —</span><h3>Structure</h3><p>I turn research and complexity into clearer information architectures, journeys and interaction models.</p></article>
+        <article class="process-step"><span class="number">03 —</span><h3>Design</h3><p>I explore ideas through wireframes and prototypes, then refine them into accessible, scalable interfaces.</p></article>
+        <article class="process-step"><span class="number">04 —</span><h3>Validate</h3><p>I test assumptions, learn from feedback and iterate with product, engineering and stakeholders.</p></article>
+      </div>
+    </section>
+
+    <footer class="contact" id="contact">
+      <div class="site-shell">
+        <div class="section-kicker mono"><span>04 / Have a good question?</span><span>Get in touch</span></div>
+        <h2 class="contact-title">Let's talk<span style="color:var(--orange)">.</span></h2>
+        <div class="contact-bottom">
+          <a class="contact-email" href="mailto:konyifan1@gmail.com">konyifan1@gmail.com ↗</a>
+          <div class="footer-note mono">Created by Yifan Kong.<br>UAL → GSA → ME</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <nav class="menu-panel" id="menuPanel" aria-hidden="true" aria-label="Main navigation">
+    <div class="menu-panel-head"><a class="wordmark" href="#home">yifan kong.</a><button class="close-button" id="closeMenu" aria-label="Close menu">×</button></div>
+    <div class="menu-links"><a href="#about">About</a><a href="#work">Works</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
+    <div class="menu-contact">GET IN TOUCH / <a href="mailto:konyifan1@gmail.com">KONYIFAN1@GMAIL.COM</a></div>
+  </nav>
+
+  <script>
+    const panel = document.getElementById('menuPanel');
+    const openButton = document.getElementById('openMenu');
+    const closeButton = document.getElementById('closeMenu');
+    function setMenu(open) {
+      panel.classList.toggle('open', open);
+      panel.setAttribute('aria-hidden', String(!open));
+      document.body.style.overflow = open ? 'hidden' : '';
+      if (open) closeButton.focus();
+      else openButton.focus();
+    }
+    openButton.addEventListener('click', () => setMenu(true));
+    closeButton.addEventListener('click', () => setMenu(false));
+    panel.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && panel.classList.contains('open')) setMenu(false);
+    });
+
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
