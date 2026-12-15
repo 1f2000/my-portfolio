@@ -24,41 +24,41 @@
 .journey-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start;position:relative;padding:10px 0 6px}
 .journey-track:before{content:"";position:absolute;left:8%;right:8%;top:50px;height:2px;background:linear-gradient(90deg,#c9c7c0,#e2a08f,#c9c7c0);opacity:.8}
 .journey-node{position:relative;z-index:1;min-width:0;padding:0 8px 14px}
-.journey-node:nth-child(2){margin-top:42px}.journey-node:nth-child(3){margin-top:12px}.journey-node:nth-child(4){margin-top:54px}.journey-node:nth-child(5){margin-top:25px}
-.journey-mood{width:78px;height:78px;border-radius:28px 35px 24px 38px;background:#e7e5df;display:grid;place-items:center;font-size:39px;transform:rotate(-5deg);box-shadow:0 5px 0 rgba(25,25,25,.06);margin-bottom:16px}
-.journey-node:nth-child(2) .journey-mood{background:#e2edc9;transform:rotate(5deg);border-radius:35px 22px 36px 25px}
-.journey-node:nth-child(3) .journey-mood{background:#f3e5c9;transform:rotate(-2deg)}
-.journey-node:nth-child(4) .journey-mood{background:#e7e5df;transform:rotate(4deg);border-radius:24px 38px 28px 35px}
-.journey-node:nth-child(5) .journey-mood{background:#f4d8d0;transform:rotate(-5deg)}
+.journey-node:nth-child(1){margin-top:72px}.journey-node:nth-child(2){margin-top:0}.journey-node:nth-child(3){margin-top:38px}.journey-node:nth-child(4){margin-top:76px}.journey-node:nth-child(5){margin-top:92px}
+.journey-mood{width:78px;height:78px;border-radius:28px 35px 24px 38px;background:#f1d5d0;display:grid;place-items:center;font-size:39px;transform:rotate(-5deg);box-shadow:0 5px 0 rgba(25,25,25,.06);margin-bottom:16px}
+.journey-node:nth-child(2) .journey-mood{background:#dcebc4;transform:rotate(5deg);border-radius:35px 22px 36px 25px}
+.journey-node:nth-child(3) .journey-mood{background:#e7e5df;transform:rotate(-2deg)}
+.journey-node:nth-child(4) .journey-mood{background:#f1d5d0;transform:rotate(4deg);border-radius:24px 38px 28px 35px}
+.journey-node:nth-child(5) .journey-mood{background:#f1d5d0;transform:rotate(-5deg)}
 .journey-stage{font:9px var(--mono);color:var(--muted);letter-spacing:.08em}
 .journey-node h3{font-size:16px;line-height:1.1;margin:7px 0 8px;letter-spacing:-.04em}
 .journey-node p{font-size:12px;line-height:1.45;color:#625f59;margin:0;max-width:190px}
-.emotion{display:inline-flex;align-items:center;gap:6px;font:10px var(--mono);letter-spacing:.02em;margin-top:12px;padding:7px 10px;border-radius:20px;background:#e8e6df;color:#56534e}
-.journey-node:nth-child(2) .emotion{background:#e2edc9;color:#48612b}
-.journey-node:nth-child(3) .emotion{background:#f3e5c9;color:#86602a}
-.journey-node:nth-child(5) .emotion{background:#f4d8d0;color:#9b4937}
+.emotion{display:inline-flex;align-items:center;gap:6px;font:10px var(--mono);letter-spacing:.02em;margin-top:12px;padding:7px 10px;border-radius:20px;background:#f1d5d0;color:#984d42}
+.journey-node:nth-child(2) .emotion{background:#dcebc4;color:#48612b}
+.journey-node:nth-child(3) .emotion{background:#e7e5df;color:#56534e}
+@media(min-width:801px){.journey-track{padding-bottom:8px}.journey-node:nth-child(2){transform:translateY(-2px)}.journey-node:nth-child(3){transform:translateY(0)}.journey-node:nth-child(1),.journey-node:nth-child(4),.journey-node:nth-child(5){transform:translateY(0)}}
 .compare-side{padding:20px;background:#eeede9;border:1px solid #dedcd5;border-radius:18px;min-height:160px;overflow:hidden}
-.compare-side.after{background:#d9ed88;border:1px solid #c6dc71;border-radius:18px}
+.compare-side.after{background:#efd0df;border:1px solid rgba(25,25,25,.06);border-radius:18px}
 .compare-side .label{font:9px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#77736c}
 .compare-side strong{display:block;font-size:19px;line-height:1.05;letter-spacing:-.05em;margin:13px 0 8px}
 .compare-side p{font-size:12px;line-height:1.45;color:#6c6962;margin:0}
-.compare-side.after p{color:#3f4b25}
+.compare-side.after p{color:#604657}
 .compare-arrow{display:grid;place-items:center;font-size:20px;color:var(--orange)}
 .before-map{height:72px;background:#e1dfda;border-radius:12px;margin-top:14px;position:relative;overflow:hidden;padding:10px}
 .before-map:before{content:"";position:absolute;inset:8px 12px;background-image:radial-gradient(circle,#a6a39c 2px,transparent 3px);background-size:24px 20px;opacity:.8}
 .before-map span{position:absolute;z-index:1;left:10px;top:10px;font:9px var(--mono);background:#f1f0ec;padding:4px 7px;border-radius:6px;color:#777}
 .after-search{height:36px;border:1px solid rgba(25,25,25,.35);background:#fff;border-radius:12px;margin-top:14px;display:flex;align-items:center;padding:0 12px;font:11px var(--mono);color:#68665f}
 .keyword-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.keyword-chips span{font:9px var(--mono);padding:5px 8px;border-radius:20px;background:rgba(255,255,255,.68);color:#35411e}
+.keyword-chips span{font:9px var(--mono);padding:5px 8px;border-radius:20px;background:rgba(255,255,255,.72);color:#604657}
 .structure-stack{display:flex;gap:5px;flex-wrap:wrap;margin-top:14px}
 .structure-stack span{font:9px var(--mono);padding:6px 8px;border-radius:8px;background:#dedcd6;color:#777}
 .structure-stack span:first-child{background:#d0cec8}
-.structure-stack.clear span{background:#fff;color:#344126;border:1px solid rgba(25,25,25,.12)}
-.structure-stack.clear span:first-child{background:#b7d65a}
+.structure-stack.clear span{background:#fff;color:#604657;border:1px solid rgba(25,25,25,.12)}
+.structure-stack.clear span:first-child{background:#e6b9ce}
 .thread-demo{margin-top:14px;display:flex;flex-direction:column;gap:5px}
 .thread-demo span{display:block;padding:7px 9px;border-radius:9px;background:#dedcd6;color:#777;font:9px var(--mono)}
 .thread-demo span:nth-child(2){margin-left:13px}.thread-demo span:nth-child(3){margin-left:26px}
-.thread-demo.clear span{margin:0;background:#fff;color:#344126;border:1px solid rgba(25,25,25,.12)}
+.thread-demo.clear span{margin:0;background:#fff;color:#604657;border:1px solid rgba(25,25,25,.12)}
 .thread-demo.clear span:nth-child(2){margin-left:12px;width:88%}.thread-demo.clear span:nth-child(3){margin-left:24px;width:76%}
 .finding-card,.demo-block,.rule,.component-showcase,.guide-visual-slot{border-radius:16px}
 @media(max-width:800px){.journey-track{grid-template-columns:1fr;gap:12px;padding-left:4px}.journey-track:before{left:39px;right:auto;top:36px;bottom:36px;width:2px;height:auto}.journey-node,.journey-node:nth-child(n){display:grid;grid-template-columns:78px 1fr;column-gap:15px;align-items:start;margin:0;padding:8px 0}.journey-mood{grid-row:span 4;margin:0}.journey-stage{padding-top:4px}.journey-node h3{margin:5px 0}.journey-node p{max-width:none}.emotion{margin-top:8px;justify-self:start}.comparison{grid-template-columns:1fr}.compare-arrow{transform:rotate(90deg)}}
@@ -105,7 +105,7 @@
 .demo-btn{border:0;border-radius:8px;background:#12657b;color:white;padding:10px 13px;font-size:11px}
 .demo-btn.inactive{background:#e2e7e7;color:#98a2a1}
 .demo-btn.hover{background:#0d4b60}
-.demo-btn.focus{outline:2px solid #ff754f;outline-offset:3px}
+.demo-btn.focus{background:#0d4b60;box-shadow:0 0 0 2px rgba(18,101,123,.18)}
 .demo-btn.pressed{background:#093847;transform:translateY(1px)}
 .status-demo{display:flex;flex-direction:column;gap:8px}
 .status-line{display:flex;align-items:center;gap:9px;font-size:11px}
@@ -122,6 +122,20 @@
 .guide-visual-slot h3{font-size:22px;letter-spacing:-.05em;margin:0 0 8px}
 .guide-visual-slot p{font-size:12px;line-height:1.5;color:var(--muted);margin:0}
 @media(max-width:800px){.journey-track{grid-template-columns:1fr;gap:14px}.journey-track:before{left:21px;right:auto;top:20px;bottom:20px;width:1px;height:auto}.journey-node{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:start}.journey-dot{grid-row:span 3}.journey-node h3{margin:3px 0 5px}.journey-node p{max-width:none}.emotion{margin-top:6px}.research-bottom,.system-thinking,.component-demo-grid{grid-template-columns:1fr}.comparison{grid-template-columns:1fr}.compare-arrow{transform:rotate(90deg)}.finding-grid{grid-template-columns:1fr 1fr}.token-row{grid-template-columns:1fr 1fr}}
+.prototype-slot{margin:28px 0 34px;padding:38px 24px;background:#f4e2eb;border-radius:24px;display:grid;place-items:center;text-align:center;min-height:360px;overflow:hidden}
+.prototype-slot-inner{max-width:520px;width:100%}
+.prototype-slot .mono{font:9px var(--mono);letter-spacing:.1em;color:#765b69}
+.prototype-device{width:min(100%,390px);margin:22px auto 18px;background:#fff;border:1px solid rgba(30,25,30,.16);border-radius:18px;padding:10px;box-shadow:0 14px 35px rgba(80,45,65,.1);transform:rotate(-1deg)}
+.prototype-device-top{height:18px;display:flex;gap:5px;align-items:center;padding:0 5px}
+.prototype-device-top i{width:6px;height:6px;border-radius:50%;background:#d7cbd1}
+.prototype-device-screen{border-radius:10px;background:#f7f5f1;padding:18px;min-height:145px}
+.prototype-screen-nav{height:8px;width:45%;background:#d7d4ce;border-radius:8px;margin-bottom:18px}
+.prototype-screen-search{height:25px;width:75%;background:#fff;border:1px solid #dedbd5;border-radius:8px;margin-bottom:12px}
+.prototype-screen-content{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.prototype-screen-content i{height:55px;background:#e8e5df;border-radius:8px}
+.prototype-slot h3{font-size:24px;letter-spacing:-.05em;margin:0 0 6px}
+.prototype-slot p{font-size:12px;color:#765b69;margin:0}
+@media(max-width:800px){.journey-node:nth-child(n){transform:none}.journey-node:nth-child(1){margin-top:0}.journey-node:nth-child(2){margin-top:0}.journey-node:nth-child(3){margin-top:0}.journey-node:nth-child(4){margin-top:0}.journey-node:nth-child(5){margin-top:0}.prototype-slot{padding:26px 16px;min-height:300px}}
 </style>
 </head>
 <body>
@@ -265,7 +279,6 @@
     <div class="screen-link"><span>Comment and discussion flow · Figma</span><a target="_blank" rel="noreferrer" href="https://www.figma.com/design/gmA1Z926Hv8xiwSDjaPnEk/%E8%AE%BE%E8%AE%A1---%E7%BD%91%E7%AB%99---QuTii?node-id=321-28951">Open design ↗</a></div>
    </div>
   </div>
-  <p class="note">The project material also records that users struggled to distinguish the Comment page from Deep Dive because the two shared a similar visual treatment. The available source does not state the participant count, so no percentage is shown here.</p>
 
  </div>
 </section>
@@ -280,20 +293,60 @@
   <article class="rule"><b>01 / Reuse patterns</b><p>Build shared components for buttons, status indicators, progress states and icons instead of styling each screen independently.</p></article>
   <article class="rule"><b>02 / Define behaviour</b><p>Document default, inactive, hover, focus and pressed states so controls respond consistently and predictably.</p></article>
   <article class="rule"><b>03 / Set spacing rules</b><p>Use Auto Layout, defined padding and consistent gaps to keep components aligned and easier to maintain.</p></article>
-  <article class="rule"><b>04 / Make status visible</b><p>Use clear visual distinctions for unfinished, in-progress and finished states, including step-based progress.</p></article>
+  <article class="rule"><b>04 / Build reusable patterns</b><p>Keep shared components consistent across different product areas, so the same visual language can support multiple user tasks.</p></article>
  </div>
  <div class="component-showcase">
-  <div class="component-showcase-head"><strong>Component behaviour / visual study</strong><span class="mono">Illustrative examples based on documented component rules</span></div>
+  <div class="component-showcase-head"><strong>Component / real interface examples</strong></div>
   <div class="component-demo-grid">
-   <div class="demo-block"><div class="demo-label">Button states / Raleway · 16px semibold</div><div class="button-states"><button class="demo-btn">Default</button><button class="demo-btn inactive">Inactive</button><button class="demo-btn hover">Hover</button><button class="demo-btn focus">Focus</button><button class="demo-btn pressed">Pressed</button></div><p class="note">Five documented states: default, inactive, hover, focus and pressed.</p></div>
-   <div class="demo-block"><div class="demo-label">Status / progress feedback</div><div class="status-demo"><div class="status-line"><i class="status-dot"></i> Unfinished</div><div class="status-line"><i class="status-dot"></i> In progress</div><div class="status-line"><i class="status-dot"></i> Finished</div></div><p class="note">A shared status language helps users understand progress at a glance.</p></div>
+   <div class="demo-block">
+    <div class="demo-label">Comment submitted / confirmation component</div>
+    <div style="display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #cfd9d7;border-radius:16px;padding:12px 16px;box-shadow:0 5px 16px rgba(20,50,55,.06)">
+     <div style="flex:1;min-width:0"><div style="font:600 16px Raleway,sans-serif;color:#263b3d">Comment submitted successfully!</div><div style="font:400 12px Raleway,sans-serif;color:#687779;margin-top:4px">Your comment will appear once approved.</div></div>
+     <span style="font-size:20px;color:#68b9ad">✓</span>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px">
+     <div><div style="font:9px var(--mono);color:var(--muted);margin-bottom:7px">TYPOGRAPHY</div><div style="font:600 16px Raleway,sans-serif">SemiBold · 16</div><div style="font:400 12px Raleway,sans-serif;color:var(--muted)">Regular · 12</div></div>
+     <div><div style="font:9px var(--mono);color:var(--muted);margin-bottom:7px">RADIUS / PADDING</div><div style="display:flex;gap:8px;align-items:center"><div style="width:46px;height:36px;border:1px solid #aabbb9;border-radius:16px;background:#f0f5f3"></div><div style="font:11px var(--mono)">16px</div></div><div style="font:10px var(--mono);color:var(--muted);margin-top:5px">12px · 16px</div></div>
+    </div>
+   </div>
+   <div class="demo-block">
+    <div class="demo-label">Button states / submit comment</div>
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+     <button class="demo-btn">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Default</span>
+     <button class="demo-btn inactive">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Inactive</span>
+     <button class="demo-btn hover">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Hover</span>
+     <button class="demo-btn focus">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Focus</span>
+     <button class="demo-btn pressed">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Pressed</span>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;margin-top:22px">
+     <div style="height:36px;width:90px;border-radius:12px;background:#12657b"></div><div style="font:10px var(--mono);color:var(--muted)">Radius 12px · Padding 12px 20px 16px</div>
+    </div>
+   </div>
   </div>
-  <div class="token-row">
-   <div class="token"><strong>16px</strong><span>Border radius / status</span></div>
-   <div class="token"><strong>12 × 16</strong><span>Button padding / px</span></div>
-   <div class="token"><strong>8px</strong><span>Gap between items</span></div>
+  <div class="component-demo-grid" style="margin-top:14px">
+   <div class="demo-block">
+    <div class="demo-label">Status / Knowledge Map</div>
+    <div style="display:flex;flex-direction:column;gap:11px;background:#fff;border:1px solid #dedfda;border-radius:12px;padding:18px 20px">
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;border:1.5px solid #58b9b0;border-radius:50%;display:inline-block"></span>Unfinished</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;background:#58b9b0;border-radius:50%;display:inline-block"></span>In Progress</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;background:#58b9b0;border-radius:50%;display:grid;place-items:center;color:white;font-size:10px">✓</span>Finished</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:7px;height:7px;background:#58b9b0;border-radius:50%;display:inline-block;margin:0 3.5px"></span>In Progress (steps)</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:7px;height:7px;border:1px solid #58b9b0;border-radius:50%;display:inline-block;margin:0 3.5px"></span>Unfinished (steps)</div>
+    </div>
+   </div>
+   <div class="demo-block">
+    <div class="demo-label">Auto Layout / spacing & structure</div>
+    <div style="background:#fff;border:1px solid #dedfda;border-radius:12px;padding:12px 20px 16px">
+     <div style="display:flex;gap:8px;align-items:center">
+      <div style="width:26px;height:26px;border-radius:7px;background:#dcece9"></div><div style="width:26px;height:26px;border-radius:7px;background:#dcece9"></div><div style="width:26px;height:26px;border-radius:7px;background:#dcece9"></div>
+     </div>
+     <div style="display:flex;justify-content:space-between;gap:8px;margin-top:15px;font:10px var(--mono);color:#657675"><span>12px top</span><span>20px sides</span><span>16px bottom</span></div>
+     <div style="height:1px;background:#dce2df;margin:12px 0"></div>
+     <div style="display:flex;gap:8px;align-items:center"><span style="width:25px;height:25px;border-radius:7px;background:#dcece9"></span><span style="font:10px var(--mono);color:#657675">8px item gap</span></div>
+     <div style="font:10px var(--mono);color:#657675;margin-top:10px">Border radius 12px · Auto Layout</div>
+    </div>
+   </div>
   </div>
-  <p class="note">The values above are taken from the Design System &amp; Component page in the supplied PDF. Button text styles are SemiBold 16px and Regular 12px in Raleway.</p>
  </div>
  <div class="two-col" style="margin-top:30px">
   <div class="copy"><h3 style="font-size:22px;letter-spacing:-.05em">Designed for handoff</h3><p>Auto Layout and documented component properties made spacing and behaviour more explicit for engineers. The design system was delivered with documentation so the patterns could be reused beyond the screens shown in this case study.</p></div>
@@ -311,6 +364,14 @@
 
 <section class="shell section">
  <div class="section-head"><h2>Prototype, align<br>and hand over.</h2><p>The high-fidelity prototype connected the redesigned Search, Q&amp;A, Comment, Deep Dive and Knowledge Map journeys into a shared reference for the team.</p></div>
+ <div class="prototype-slot">
+  <div class="prototype-slot-inner">
+   <span class="mono">INTERACTIVE PROTOTYPE / RESERVED AREA</span>
+   <div class="prototype-device"><div class="prototype-device-top"><i></i><i></i><i></i></div><div class="prototype-device-screen"><div class="prototype-screen-nav"></div><div class="prototype-screen-search"></div><div class="prototype-screen-content"><i></i><i></i><i></i></div></div></div>
+   <h3>Explore the product</h3>
+   <p>Interactive prototype will be embedded here.</p>
+  </div>
+ </div>
  <div class="outcome-grid">
   <div><h3>Deliverables</h3><ul><li>Redesigned Search Landing Page, Knowledge Map and Comment System.</li><li>Guided tour / onboarding concepts aligned with the evolving product flow.</li><li>Reusable component library and documented interaction states.</li><li>High-fidelity Figma prototype and design handoff material.</li></ul></div>
   <div><h3>Collaboration outcomes</h3><ul><li>Used a mid-fidelity prototype to communicate the comment hierarchy issue to the Product Owner.</li><li>Secured agreement to simplify the comment hierarchy, influencing the product direction.</li><li>The Product Manager used the high-fidelity prototype for user testing and reported positive feedback on clarity and flow.</li><li>The prototype acted as a shared reference during Product and Engineering handoff.</li></ul></div>
