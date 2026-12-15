@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eeeae2">
+<meta name="description" content="QuTii — UX/UI case study by Yifan Kong. Making a complex knowledge discovery platform easier to understand and explore.">
+<title>QuTii — UX/UI Case Study | Yifan Kong</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eeeae2;--ink:#191919;--muted:#77736c;--line:rgba(25,25,25,.2);--orange:#ff5938;--blue:#a8c5ff;--lime:#d6ed78;--teal:#087d83;--deep:#123e50;--white:#faf8f2;--mono:"DM Mono",monospace;--sans:"Space Grotesk",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(1240px,calc(100% - 64px));margin:auto}.mono{font:10px/1.5 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}.topbar{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.wordmark{font-weight:700;letter-spacing:-.06em}.back{border:1px solid var(--ink);border-radius:30px;padding:10px 16px;font:10px var(--mono);text-transform:uppercase}.back:hover{background:var(--ink);color:var(--paper)}
+.hero{padding:76px 0 84px;border-bottom:1px solid var(--line)}.eyebrow{display:flex;justify-content:space-between;gap:20px}.hero h1{font-size:clamp(66px,12vw,150px);line-height:.82;letter-spacing:-.105em;text-transform:uppercase;margin:64px 0 44px;max-width:1100px}.hero h1 span{color:var(--orange)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:8vw;align-items:end}.lede{font-size:clamp(22px,3vw,36px);line-height:1.12;letter-spacing:-.055em;max-width:660px;margin:0}.hero-aside{color:var(--muted);font-size:15px;line-height:1.6;max-width:390px}.meta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:54px;border-top:1px solid var(--line);padding-top:20px}.meta-item strong{display:block;font-size:14px;font-weight:600;margin-top:8px}.section{padding:92px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;margin-bottom:44px}.section-head h2{font-size:clamp(42px,7vw,82px);line-height:.9;letter-spacing:-.085em;margin:0;max-width:620px}.section-head p{max-width:370px;color:var(--muted);line-height:1.6;margin:0}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:7vw}.copy{font-size:18px;line-height:1.55;max-width:590px}.copy p:first-child{margin-top:0}.muted{color:var(--muted)}.callout{background:var(--ink);color:var(--paper);padding:28px 30px;max-width:580px}.callout .mono{color:#aaa69e}.callout p{font-size:23px;line-height:1.2;letter-spacing:-.04em;margin:16px 0 0}.problem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.problem{border-top:2px solid var(--ink);padding:16px 12px 0 0}.problem b{display:block;font-size:18px;letter-spacing:-.04em;margin-bottom:10px}.problem p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}.journey{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:36px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.journey-step{padding:18px 14px 22px 0;min-width:0}.journey-step+.journey-step{border-left:1px solid var(--line);padding-left:14px}.journey-step .num{font:11px var(--mono);color:var(--orange)}.journey-step h3{font-size:16px;margin:22px 0 8px;letter-spacing:-.04em}.journey-step p{font-size:12px;line-height:1.5;color:var(--muted);margin:0}.journey-step em{display:block;font-size:11px;font-style:normal;margin-top:14px}
+.decision{display:grid;grid-template-columns:.8fr 1.2fr;gap:7vw;align-items:start}.decision h3{font-size:clamp(30px,4vw,48px);letter-spacing:-.07em;line-height:.98;margin:0}.decision-copy{font-size:18px;line-height:1.6;max-width:680px}.decision-copy p:first-child{margin-top:0}.sequence{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}.sequence-card{padding:18px;background:var(--white);min-height:150px}.sequence-card:nth-child(2){background:var(--blue)}.sequence-card:nth-child(3){background:var(--lime)}.sequence-card b{display:block;font-size:17px;margin:18px 0 8px}.sequence-card p{font-size:13px;line-height:1.45;margin:0}
+.workstream{margin-top:54px}.workstream:first-of-type{margin-top:0}.workstream-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:1px solid var(--line);padding-top:18px;margin-bottom:22px}.workstream-top h3{font-size:clamp(28px,4vw,46px);letter-spacing:-.07em;margin:0}.workstream-top span{font:10px var(--mono);color:var(--muted);text-transform:uppercase}.screen-frame{background:#f6f7f8;border:1px solid rgba(0,0,0,.12);padding:10px;overflow:hidden}.screen-frame iframe{width:100%;height:560px;border:0;display:block;background:#f6f7f8}.screen-link{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;font:10px var(--mono);text-transform:uppercase;color:var(--muted)}.screen-link a{color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:3px}.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.work-copy h4{font-size:20px;margin:0 0 10px;letter-spacing:-.04em}.work-copy p{font-size:15px;line-height:1.6;color:var(--muted);margin:0 0 14px}.insight{background:var(--white);padding:18px 20px;margin-top:16px}.insight .big{font-size:42px;line-height:1;letter-spacing:-.07em}.insight p{font-size:12px;line-height:1.5;color:var(--muted);margin:8px 0 0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.metric{background:var(--white);padding:20px}.metric strong{display:block;font-size:clamp(30px,4vw,50px);letter-spacing:-.08em;line-height:1}.metric p{font-size:12px;line-height:1.5;color:var(--muted);margin:10px 0 0}.note{font-size:11px;line-height:1.5;color:var(--muted);margin-top:14px}
+.system-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.system-panel{background:var(--white);padding:24px}.system-panel h3{margin:0 0 18px;font-size:20px}.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.swatch{height:65px;border:1px solid rgba(0,0,0,.08)}.swatch-label{font:9px var(--mono);color:var(--muted);margin-top:6px}.component-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pill{border-radius:99px;background:#e7f0ef;color:var(--deep);padding:10px 15px;font-size:12px}.btn{border:0;border-radius:8px;background:var(--deep);color:white;padding:11px 18px;font-size:12px}.status{border:1px solid #b8d8d5;border-radius:12px;padding:12px 14px;font-size:12px;color:var(--deep)}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.principle{padding:22px;background:var(--ink);color:var(--paper);min-height:190px}.principle .mono{color:#aaa69e}.principle h3{font-size:24px;letter-spacing:-.06em;margin:28px 0 10px}.principle p{font-size:13px;line-height:1.5;color:#c9c4ba;margin:0}.outcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.outcome-grid h3{font-size:22px;margin:0 0 16px}.outcome-grid ul{padding-left:18px;margin:0}.outcome-grid li{font-size:15px;line-height:1.6;margin:0 0 10px}.reflection{background:var(--orange);padding:30px;margin-top:32px}.reflection h3{font-size:clamp(32px,5vw,56px);letter-spacing:-.08em;margin:0 0 16px}.reflection p{font-size:17px;line-height:1.55;max-width:850px;margin:0}.next{padding:72px 0;display:flex;justify-content:space-between;align-items:center;gap:24px}.next h2{font-size:clamp(38px,6vw,70px);letter-spacing:-.08em;line-height:.9;margin:12px 0 0}.next a{border:1px solid var(--ink);border-radius:40px;padding:14px 20px;font:10px var(--mono);text-transform:uppercase}.next a:hover{background:var(--ink);color:var(--paper)}footer{background:var(--ink);color:var(--paper);padding:24px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;font:10px var(--mono);color:#aaa69e}
+@media(max-width:800px){.shell{width:calc(100% - 36px)}.hero{padding:52px 0}.hero h1{font-size:clamp(60px,15vw,100px);margin:58px 0 36px}.hero-grid,.two-col,.decision,.work-grid,.system-grid,.outcome-grid{grid-template-columns:1fr;gap:22px}.meta-grid{grid-template-columns:1fr 1fr}.section{padding:66px 0}.section-head{flex-direction:column}.problem-grid{grid-template-columns:1fr 1fr;row-gap:28px}.journey{grid-template-columns:1fr}.journey-step,.journey-step+.journey-step{border-left:0;border-bottom:1px solid var(--line);padding:16px 0}.journey-step h3{margin:10px 0 6px}.sequence{grid-template-columns:1fr}.screen-frame iframe{height:430px}.metrics,.principles{grid-template-columns:1fr}.swatches{grid-template-columns:repeat(5,1fr)}.next{align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="shell topbar"><a class="wordmark" href="/">yifan kong<span style="color:var(--orange)">.</span></a><a class="back" href="/#work">← Back to selected work</a></header>
+<main>
+<section class="shell hero">
+ <div class="eyebrow mono"><span>UX/UI DESIGN / PRODUCT STRATEGY</span><span>CASE STUDY 01</span></div>
+ <h1>Making knowledge<br>easier to <span>explore.</span></h1>
+ <div class="hero-grid">
+  <p class="lede">Reframing a complex knowledge platform around clearer entry points, simpler interactions and guidance that arrives at the right moment.</p>
+  <p class="hero-aside">QuTii is a knowledge-discovery platform for researchers and professionals. I worked across its Search Landing Page, Knowledge Map, Comment System, Onboarding / Guide and Design System, collaborating closely with the Product Owner and Engineering team.</p>
+ </div>
+ <div class="meta-grid">
+  <div class="meta-item"><span class="mono">ROLE</span><strong>UX/UI Designer</strong></div>
+  <div class="meta-item"><span class="mono">PRODUCT</span><strong>Knowledge discovery platform</strong></div>
+  <div class="meta-item"><span class="mono">COLLABORATION</span><strong>Product · Engineering</strong></div>
+  <div class="meta-item"><span class="mono">SCOPE</span><strong>Web experience · Design system</strong></div>
+ </div>
+</section>
+
+<section class="shell section">
+ <div class="section-head"><h2>The challenge<br>was not a lack of features.</h2><p>The platform already offered powerful ways to search, explore topics and discuss research. The difficulty was helping people understand where to begin and how the different layers fitted together.</p></div>
+ <div class="problem-grid">
+  <article class="problem"><b>No clear starting point</b><p>Users landed in a dense experience without a dedicated page explaining the platform or directing them to a first action.</p></article>
+  <article class="problem"><b>High visual complexity</b><p>The Knowledge Map used multiple layers and a visual language that was difficult for first-time users to interpret.</p></article>
+  <article class="problem"><b>Unclear interactions</b><p>Users could not always tell which map elements were clickable or how to move between levels.</p></article>
+  <article class="problem"><b>Nested discussions</b><p>The comment experience had several reply levels, making it hard to understand where to read or contribute.</p></article>
+ </div>
+ <div class="two-col" style="margin-top:42px">
+  <div class="copy"><p>The original experience placed a large, complex Knowledge Map at the centre of the first impression. Search — the clearest starting intent for many users — did not have enough visual priority.</p><p class="muted">The project documentation also recorded user comments such as “I don’t know where to start” and that the discussion threads were confusing to follow.</p></div>
+  <aside class="callout"><span class="mono">The design question</span><p>How might we make the platform’s core value understandable before asking users to navigate its full complexity?</p></aside>
+ </div>
+</section>
+
+<section class="shell section">
+ <div class="section-head"><h2>Map the first<br>meaningful session.</h2><p>I documented the journey from landing on the platform to joining a discussion, so that broad feedback could be translated into specific moments of friction.</p></div>
+ <div class="journey">
+  <article class="journey-step"><span class="num">01 / ENTRY</span><h3>Landing Page</h3><p>Wants to understand what the platform does and where to start.</p><em>Confused · Ambiguous information</em></article>
+  <article class="journey-step"><span class="num">02 / EXPLORE</span><h3>First Exploration</h3><p>Searches tags, browses related topics, comments and references.</p><em>Interested · Dense layout</em></article>
+  <article class="journey-step"><span class="num">03 / CONTRIBUTE</span><h3>Attempt to Comment</h3><p>Wants to share a viewpoint but is unsure how the comment flow works.</p><em>Thoughtful · Unclear posting path</em></article>
+  <article class="journey-step"><span class="num">04 / DEEPEN</span><h3>Enter Deep Dive</h3><p>Explores different viewpoints and related reference information.</p><em>Confused · Complex hierarchy</em></article>
+  <article class="journey-step"><span class="num">05 / PARTICIPATE</span><h3>Join Discussion</h3><p>Tries to reply to useful comments and continue the conversation.</p><em>Troubled · Limited comment space</em></article>
+ </div>
+ <div class="two-col" style="margin-top:38px">
+  <div class="copy"><h3 style="font-size:22px;letter-spacing:-.05em">Four patterns emerged</h3><p><b>Decision paralysis:</b> no clear entry point or value proposition.</p><p><b>Hidden capability:</b> useful tools were present but not discoverable.</p><p><b>Unclear information architecture:</b> Search was a primary intent, but the map dominated the visual hierarchy.</p><p><b>State overload:</b> the map and comment system exposed too many nested levels at once.</p></div>
+  <div class="copy muted"><p>The journey map helped connect the landing experience, exploration and contribution flow. It also made the relationship between the Knowledge Map and comment hierarchy easier to discuss with the team.</p><p>Rather than treating each screen as an isolated UI problem, I used the journey to identify where the overall product experience needed clearer structure.</p></div>
+ </div>
+</section>
+
+<section class="shell section">
+ <div class="decision">
+  <h3>A guide was requested.<br>But was it the right first step?</h3>
+  <div class="decision-copy">
+   <p>The Product Owner initially asked for a web guide because the platform felt too complicated. As the product flows and pages were still changing, I recognised that building a fixed onboarding flow too early would risk explaining interactions that were not yet stable.</p>
+   <p>My approach was to address the underlying experience first: clarify the landing page, reorganise the main navigation and reduce friction in the Knowledge Map and discussion flow. Once the core structure was clearer, I returned to the guide and aligned it with the updated experience.</p>
+   <div class="sequence">
+    <div class="sequence-card"><span class="mono">FIRST</span><b>Clarify</b><p>Make the core entry point and product value easier to understand.</p></div>
+    <div class="sequence-card"><span class="mono">THEN</span><b>Stabilise</b><p>Refine the key journeys, hierarchy and interaction patterns.</p></div>
+    <div class="sequence-card"><span class="mono">AFTER</span><b>Guide</b><p>Explain the product using a flow that reflects the current experience.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="shell section">
+ <div class="section-head"><h2>Three connected<br>design workstreams.</h2><p>I treated the Landing Page, Knowledge Map and Comment System as parts of one experience: helping users enter, explore and participate.</p></div>
+
+ <div class="workstream">
+  <div class="workstream-top"><h3>01 / Search Landing Page</h3><span>Entry point · Value proposition</span></div>
+  <div class="work-grid">
+   <div class="work-copy">
+    <h4>Make Search the obvious first action.</h4>
+    <p>The original page gave the Knowledge Map most of the visual attention. I reorganised the hierarchy around keyword search, then added trending keywords as a low-friction discovery route.</p>
+    <p>Three concise value cards — <b>Beyond Search</b>, <b>Compare Perspectives</b> and <b>Trusted Knowledge</b> — explain why users might continue exploring beyond a simple keyword query.</p>
+    <div class="insight"><div class="big">90%+</div><p>In the documented usability testing, users used trending keywords as an entry point. This is a test result, not a claim about long-term product adoption.</p></div>
+   </div>
+   <div>
+    <div class="screen-frame"><iframe loading="lazy" title="QuTii Search Landing Page Figma frame" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FgmA1Z926Hv8xiwSDjaPnEk%2F%E8%AE%BE%E8%AE%A1---%E7%BD%91%E7%AB%99---QuTii%3Fnode-id%3D321-28030"></iframe></div>
+    <div class="screen-link"><span>Final landing page · Figma</span><a target="_blank" rel="noreferrer" href="https://www.figma.com/design/gmA1Z926Hv8xiwSDjaPnEk/%E8%AE%BE%E8%AE%A1---%E7%BD%91%E7%AB%99---QuTii?node-id=321-28030">Open design ↗</a></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="workstream">
+  <div class="workstream-top"><h3>02 / Knowledge Map</h3><span>Information architecture · Visual hierarchy</span></div>
+  <div class="work-grid">
+   <div>
+    <div class="screen-frame"><iframe loading="lazy" title="QuTii Knowledge Map Figma frame" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FgmA1Z926Hv8xiwSDjaPnEk%2F%E8%AE%BE%E8%AE%A1---%E7%BD%91%E7%AB%99---QuTii%3Fnode-id%3D321-28182"></iframe></div>
+    <div class="screen-link"><span>Knowledge Map · Figma</span><a target="_blank" rel="noreferrer" href="https://www.figma.com/design/gmA1Z926Hv8xiwSDjaPnEk/%E8%AE%BE%E8%AE%A1---%E7%BD%91%E7%AB%99---QuTii?node-id=321-28182">Open design ↗</a></div>
+   </div>
+   <div class="work-copy">
+    <h4>Turn a dense map into a navigable hierarchy.</h4>
+    <p>The earlier map exposed as many as five levels — Topics, Subtopics, Nodes, Q&amp;A and deeper content. The visual language was inconsistent, and users struggled to understand the relationship between levels and interactive elements.</p>
+    <p>I refined the visual foundation, simplified node styles, added clearer hierarchy cues and improved the affordance of clickable areas. I also explored a list-view sidebar to give users another way to scan and review content.</p>
+    <p>The design moved from a dark, visually dense map towards a lighter presentation after user feedback.</p>
+    <div class="insight"><div class="big">+60%</div><p>Knowledge Map adoption / engagement was reported in the project case-study material. The underlying measurement definition and sample size are not specified in the available document.</p></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="workstream">
+  <div class="workstream-top"><h3>03 / Comment System</h3><span>Interaction model · Discussion hierarchy</span></div>
+  <div class="work-grid">
+   <div class="work-copy">
+    <h4>Reduce the effort required to follow a conversation.</h4>
+    <p>The original discussion model nested Comment, Deep Dive, Discussion and Join Discussion. Users could not always distinguish the comment page from Deep Dive, and the reply structure made it difficult to know where to contribute.</p>
+    <p>I built a mid-fidelity prototype to demonstrate the confusing flow to the Product Owner. This made the problem tangible and helped the team discuss simplifying the reply hierarchy, rather than adding another layer of explanation.</p>
+    <p>The revised direction reduced the documented comment layers from four to three, introduced a distinct dark “Deep Dive” area for deeper reading and explored a wider modal layout for more comfortable discussion.</p>
+   </div>
+   <div>
+    <div class="screen-frame"><iframe loading="lazy" title="QuTii Comment System Figma frame" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fdesign%2FgmA1Z926Hv8xiwSDjaPnEk%2F%E8%AE%BE%E8%AE%A1---%E7%BD%91%E7%AB%99---QuTii%3Fnode-id%3D321-28951"></iframe></div>
+    <div class="screen-link"><span>Comment and discussion flow · Figma</span><a target="_blank" rel="noreferrer" href="https://www.figma.com/design/gmA1Z926Hv8xiwSDjaPnEk/%E8%AE%BE%E8%AE%A1---%E7%BD%91%E7%AB%99---QuTii?node-id=321-28951">Open design ↗</a></div>
+   </div>
+  </div>
+  <div class="metrics">
+   <div class="metric"><strong>100%</strong><p>Of the documented test participants preferred the wider modal layout.</p></div>
+   <div class="metric"><strong>80%</strong><p>Wanted stronger visual distinction for their own comments; this was implemented.</p></div>
+   <div class="metric"><strong>70%</strong><p>Still found the nested reply function complex, indicating remaining interaction work.</p></div>
+  </div>
+  <p class="note">The same project material records that 60% of users could not distinguish the Comment page and Deep Dive page because they shared a similar colour. These findings are presented as usability feedback; the available document does not state the participant count.</p>
+ </div>
+</section>
+
+<section class="shell section">
+ <div class="section-head"><h2>Make the system<br>consistent.</h2><p>The work extended beyond individual screens. I organised reusable components and visual rules to support consistency across the updated experience and make handoff clearer.</p></div>
+ <div class="system-grid">
+  <div class="system-panel"><h3>Visual foundations</h3><div class="swatches"><div><div class="swatch" style="background:#136882"></div><div class="swatch-label">Brand blue</div></div><div><div class="swatch" style="background:#d1f0e8"></div><div class="swatch-label">Light teal</div></div><div><div class="swatch" style="background:#0e303d"></div><div class="swatch-label">Deep tone</div></div><div><div class="swatch" style="background:#f5f7f8"></div><div class="swatch-label">Surface</div></div><div><div class="swatch" style="background:#ffffff"></div><div class="swatch-label">White</div></div></div><p class="note">Colour swatches are representative of the interface shown in the supplied design material; this page does not claim to reproduce every original token value.</p></div>
+  <div class="system-panel"><h3>Reusable interaction patterns</h3><div class="component-row"><span class="pill">Trending keyword</span><button class="btn">Primary action</button><span class="status">✓ Comment submitted</span></div><p class="note">The documented component work included button states, comment submission feedback, status/progress indicators, icons, Auto Layout patterns and typography styles.</p></div>
+ </div>
+ <div class="two-col" style="margin-top:28px">
+  <div class="copy"><h3 style="font-size:22px">Component behaviour</h3><p>Default, inactive, hover, focus and pressed button states were documented. Comment and status components used consistent spacing, padding and corner-radius rules.</p></div>
+  <div class="copy"><h3 style="font-size:22px">Responsive thinking</h3><p>I also considered how the core components and navigation would behave on mobile, although the product roadmap placed mobile adaptation after the web launch. This helped surface responsive considerations early without presenting mobile as the launched scope.</p></div>
+ </div>
+</section>
+
+<section class="shell section">
+ <div class="section-head"><h2>Guide the user<br>after the flow is clear.</h2><p>Once the main entry point and core interaction patterns had been reorganised, guidance could be aligned with the product users were actually seeing.</p></div>
+ <div class="two-col">
+  <div class="copy"><p>The guide was not treated as a substitute for a clear interface. Instead, it became a supporting layer: helping users understand key areas and actions after the underlying navigation and page structure had been clarified.</p><p class="muted">The supplied materials include an early guided-tour concept and a later prototype flow. The final guide's exact screen-by-screen content is not fully documented in the PDF, so this case study focuses on the design rationale rather than claiming a complete final guide specification.</p></div>
+  <aside class="callout"><span class="mono">A sequencing decision</span><p>First make the product easier to understand. Then use guidance to help users discover what remains unfamiliar.</p></aside>
+ </div>
+</section>
+
+<section class="shell section">
+ <div class="section-head"><h2>Prototype, align<br>and hand over.</h2><p>The high-fidelity prototype connected the redesigned Search, Q&amp;A, Comment, Deep Dive and Knowledge Map journeys into a shared reference for the team.</p></div>
+ <div class="outcome-grid">
+  <div><h3>Deliverables</h3><ul><li>Redesigned Search Landing Page, Knowledge Map and Comment System.</li><li>Guided tour / onboarding concepts aligned with the evolving product flow.</li><li>Reusable component library and documented interaction states.</li><li>High-fidelity Figma prototype and design handoff material.</li></ul></div>
+  <div><h3>Collaboration outcomes</h3><ul><li>Used a mid-fidelity prototype to communicate the comment hierarchy issue to the Product Owner.</li><li>Secured agreement to simplify the comment hierarchy, influencing the product direction.</li><li>The Product Manager used the high-fidelity prototype for user testing and reported positive feedback on clarity and flow.</li><li>The prototype acted as a shared reference during Product and Engineering handoff.</li></ul></div>
+ </div>
+ <div class="reflection"><h3>What I learned</h3><p>In a complex product, clarity is often a sequencing problem. Adding guidance can help, but only when the underlying journey is stable enough to explain. By first improving information architecture and simplifying interactions, I could make the product easier to navigate — and make the guide more useful when it arrived.</p></div>
+</section>
+
+<section class="shell next"><div><span class="mono">NEXT / UX/UI DESIGN</span><h2>More projects<br>coming into focus.</h2></div><a href="/#work">Back to selected work ↗</a></section>
+</main>
+<footer><div class="shell footer-inner"><span>YIFAN KONG / EXPERIENCE DESIGNER</span><span>DESIGNED WITH CLARITY · BUILT WITH CARE</span></div></footer>
+</body>
+</html>
