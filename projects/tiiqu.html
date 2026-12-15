@@ -20,15 +20,48 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* Case-study visual storytelling */
 .visual-kicker{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.journey-visual{background:var(--white);padding:28px 30px 24px;border:1px solid var(--line)}
-.journey-track{display:grid;grid-template-columns:repeat(5,1fr);position:relative;gap:10px}
-.journey-track:before{content:"";position:absolute;left:8%;right:8%;top:22px;height:1px;background:var(--line)}
-.journey-node{position:relative;z-index:1}
-.journey-dot{width:44px;height:44px;border:1px solid var(--ink);background:var(--paper);border-radius:50%;display:grid;place-items:center;font:11px var(--mono)}
-.journey-node:nth-child(1) .journey-dot,.journey-node:nth-child(4) .journey-dot,.journey-node:nth-child(5) .journey-dot{background:#ffd8ce;border-color:var(--orange)}
-.journey-node h3{font-size:15px;line-height:1.15;margin:16px 0 7px;letter-spacing:-.035em}
-.journey-node p{font-size:12px;line-height:1.45;color:var(--muted);margin:0;max-width:180px}
-.emotion{font:9px var(--mono);text-transform:uppercase;letter-spacing:.06em;display:inline-block;margin-top:12px;color:#b74731}
+.journey-visual{background:#f9f8f4;padding:30px;border:1px solid rgba(25,25,25,.12);border-radius:22px;overflow:hidden}
+.journey-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start;position:relative;padding:10px 0 6px}
+.journey-track:before{content:"";position:absolute;left:8%;right:8%;top:50px;height:2px;background:linear-gradient(90deg,#c9c7c0,#e2a08f,#c9c7c0);opacity:.8}
+.journey-node{position:relative;z-index:1;min-width:0;padding:0 8px 14px}
+.journey-node:nth-child(2){margin-top:42px}.journey-node:nth-child(3){margin-top:12px}.journey-node:nth-child(4){margin-top:54px}.journey-node:nth-child(5){margin-top:25px}
+.journey-mood{width:78px;height:78px;border-radius:28px 35px 24px 38px;background:#e7e5df;display:grid;place-items:center;font-size:39px;transform:rotate(-5deg);box-shadow:0 5px 0 rgba(25,25,25,.06);margin-bottom:16px}
+.journey-node:nth-child(2) .journey-mood{background:#e2edc9;transform:rotate(5deg);border-radius:35px 22px 36px 25px}
+.journey-node:nth-child(3) .journey-mood{background:#f3e5c9;transform:rotate(-2deg)}
+.journey-node:nth-child(4) .journey-mood{background:#e7e5df;transform:rotate(4deg);border-radius:24px 38px 28px 35px}
+.journey-node:nth-child(5) .journey-mood{background:#f4d8d0;transform:rotate(-5deg)}
+.journey-stage{font:9px var(--mono);color:var(--muted);letter-spacing:.08em}
+.journey-node h3{font-size:16px;line-height:1.1;margin:7px 0 8px;letter-spacing:-.04em}
+.journey-node p{font-size:12px;line-height:1.45;color:#625f59;margin:0;max-width:190px}
+.emotion{display:inline-flex;align-items:center;gap:6px;font:10px var(--mono);letter-spacing:.02em;margin-top:12px;padding:7px 10px;border-radius:20px;background:#e8e6df;color:#56534e}
+.journey-node:nth-child(2) .emotion{background:#e2edc9;color:#48612b}
+.journey-node:nth-child(3) .emotion{background:#f3e5c9;color:#86602a}
+.journey-node:nth-child(5) .emotion{background:#f4d8d0;color:#9b4937}
+.compare-side{padding:20px;background:#eeede9;border:1px solid #dedcd5;border-radius:18px;min-height:160px;overflow:hidden}
+.compare-side.after{background:#d9ed88;border:1px solid #c6dc71;border-radius:18px}
+.compare-side .label{font:9px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#77736c}
+.compare-side strong{display:block;font-size:19px;line-height:1.05;letter-spacing:-.05em;margin:13px 0 8px}
+.compare-side p{font-size:12px;line-height:1.45;color:#6c6962;margin:0}
+.compare-side.after p{color:#3f4b25}
+.compare-arrow{display:grid;place-items:center;font-size:20px;color:var(--orange)}
+.before-map{height:72px;background:#e1dfda;border-radius:12px;margin-top:14px;position:relative;overflow:hidden;padding:10px}
+.before-map:before{content:"";position:absolute;inset:8px 12px;background-image:radial-gradient(circle,#a6a39c 2px,transparent 3px);background-size:24px 20px;opacity:.8}
+.before-map span{position:absolute;z-index:1;left:10px;top:10px;font:9px var(--mono);background:#f1f0ec;padding:4px 7px;border-radius:6px;color:#777}
+.after-search{height:36px;border:1px solid rgba(25,25,25,.35);background:#fff;border-radius:12px;margin-top:14px;display:flex;align-items:center;padding:0 12px;font:11px var(--mono);color:#68665f}
+.keyword-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.keyword-chips span{font:9px var(--mono);padding:5px 8px;border-radius:20px;background:rgba(255,255,255,.68);color:#35411e}
+.structure-stack{display:flex;gap:5px;flex-wrap:wrap;margin-top:14px}
+.structure-stack span{font:9px var(--mono);padding:6px 8px;border-radius:8px;background:#dedcd6;color:#777}
+.structure-stack span:first-child{background:#d0cec8}
+.structure-stack.clear span{background:#fff;color:#344126;border:1px solid rgba(25,25,25,.12)}
+.structure-stack.clear span:first-child{background:#b7d65a}
+.thread-demo{margin-top:14px;display:flex;flex-direction:column;gap:5px}
+.thread-demo span{display:block;padding:7px 9px;border-radius:9px;background:#dedcd6;color:#777;font:9px var(--mono)}
+.thread-demo span:nth-child(2){margin-left:13px}.thread-demo span:nth-child(3){margin-left:26px}
+.thread-demo.clear span{margin:0;background:#fff;color:#344126;border:1px solid rgba(25,25,25,.12)}
+.thread-demo.clear span:nth-child(2){margin-left:12px;width:88%}.thread-demo.clear span:nth-child(3){margin-left:24px;width:76%}
+.finding-card,.demo-block,.rule,.component-showcase,.guide-visual-slot{border-radius:16px}
+@media(max-width:800px){.journey-track{grid-template-columns:1fr;gap:12px;padding-left:4px}.journey-track:before{left:39px;right:auto;top:36px;bottom:36px;width:2px;height:auto}.journey-node,.journey-node:nth-child(n){display:grid;grid-template-columns:78px 1fr;column-gap:15px;align-items:start;margin:0;padding:8px 0}.journey-mood{grid-row:span 4;margin:0}.journey-stage{padding-top:4px}.journey-node h3{margin:5px 0}.journey-node p{max-width:none}.emotion{margin-top:8px;justify-self:start}.comparison{grid-template-columns:1fr}.compare-arrow{transform:rotate(90deg)}}
 .research-bottom{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
 .finding-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .finding-card{padding:18px;background:var(--ink);color:var(--paper);min-height:140px}
@@ -126,13 +159,13 @@
 <section class="shell section">
  <div class="section-head"><h2>Research the<br>moments that matter.</h2><p>I mapped the first-session journey to connect user feedback with specific points of friction — from understanding the platform to joining a discussion.</p></div>
  <div class="journey-visual">
-  <div class="visual-kicker">First-session journey / from entry to participation</div>
+  <div class="visual-kicker">First-session journey / how the experience feels</div>
   <div class="journey-track">
-   <article class="journey-node"><div class="journey-dot">01</div><h3>Landing page</h3><p>Understand what QuTii offers and where to begin.</p><span class="emotion">Confused · unclear entry</span></article>
-   <article class="journey-node"><div class="journey-dot">02</div><h3>Explore</h3><p>Search tags, browse related topics and references.</p><span class="emotion" style="color:#6f8e83">Interested · dense layout</span></article>
-   <article class="journey-node"><div class="journey-dot">03</div><h3>Comment</h3><p>Share a viewpoint and work out how to post.</p><span class="emotion">Thoughtful · unclear action</span></article>
-   <article class="journey-node"><div class="journey-dot">04</div><h3>Deep Dive</h3><p>Explore different viewpoints and supporting information.</p><span class="emotion">Confused · unclear hierarchy</span></article>
-   <article class="journey-node"><div class="journey-dot">05</div><h3>Join discussion</h3><p>Reply to comments and continue the conversation.</p><span class="emotion">Troubled · limited space</span></article>
+   <article class="journey-node"><div class="journey-mood" aria-label="Confused">😕</div><span class="journey-stage">01 / ENTRY</span><h3>Landing Page</h3><p>Wants to understand what the platform offers and clicks Search.</p><span class="emotion">😕 Confused</span><p class="note">Pain point: unclear information, click targets and available services.</p></article>
+   <article class="journey-node"><div class="journey-mood" aria-label="Interested">🤔</div><span class="journey-stage">02 / DISCOVERY</span><h3>First Exploration</h3><p>Searches tags, browses comments and follows related references.</p><span class="emotion">🙂 Interested</span><p class="note">Pain point: uneven layout, dense content and limited display area.</p></article>
+   <article class="journey-node"><div class="journey-mood" aria-label="Thoughtful">😶</div><span class="journey-stage">03 / PARTICIPATION</span><h3>Attempt to Comment</h3><p>Wants to share a viewpoint and start a discussion.</p><span class="emotion">😶 Thoughtful</span><p class="note">Pain point: unsure when and how to post a comment.</p></article>
+   <article class="journey-node"><div class="journey-mood" aria-label="Confused">😵‍💫</div><span class="journey-stage">04 / DEEPER READING</span><h3>Enter Deep Dive</h3><p>Explores different viewpoints and related references.</p><span class="emotion">😕 Confused</span><p class="note">Pain point: unclear Deep Dive function and complex hierarchy.</p></article>
+   <article class="journey-node"><div class="journey-mood" aria-label="Troubled">😣</div><span class="journey-stage">05 / DISCUSSION</span><h3>Join Discussion</h3><p>Replies to comments and joins valuable discussions.</p><span class="emotion">😣 Troubled</span><p class="note">Pain point: insufficient comment space and visual clutter.</p></article>
   </div>
  </div>
  <div class="research-bottom">
@@ -181,9 +214,9 @@
     <p>The original experience did not give users a dedicated landing page. The Knowledge Map carried much of the first impression, while the platform’s core value and available actions were difficult to scan.</p>
     <p>I shifted the hierarchy towards Search, then used trending keywords to offer a more guided way into discovery. Supporting content explains three reasons to continue: <b>Beyond Search</b>, <b>Compare Perspectives</b> and <b>Trusted Knowledge</b>.</p>
     <div class="comparison">
-     <div class="compare-side"><span class="label">Before / map-led</span><strong>Explore first, understand later</strong><p>A dense map appeared before the platform had explained where to start.</p><div class="mini-map dense"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+     <div class="compare-side"><span class="label">Before / no dedicated landing page</span><strong>No clear first step</strong><p>Users arrived at a feature-rich map without an introduction to the platform or a clear starting point.</p><div class="before-map"><span>Knowledge Map · main view</span></div></div>
      <div class="compare-arrow">→</div>
-     <div class="compare-side after"><span class="label">Design direction / search-led</span><strong>Start with a clear intent</strong><p>Search becomes the primary action, with suggested routes into exploration.</p><div class="mini-search">⌕ &nbsp; Search knowledge</div></div>
+     <div class="compare-side after"><span class="label">Redesign / search-led landing page</span><strong>Search comes first</strong><p>A clear search action, supported by suggested keywords and a short explanation of the platform.</p><div class="after-search">⌕ &nbsp; Search knowledge</div><div class="keyword-chips"><span>Trending topic</span><span>Explore tags</span><span>Discover</span></div></div>
     </div>
    </div>
    <div>
@@ -205,9 +238,9 @@
     <p>The map could expose up to five visual layers. Users found the visual language and hierarchy difficult to interpret, and interactive elements did not always read as interactive.</p>
     <p>I focused on making the hierarchy easier to scan: clarifying the relationship between levels, improving clickable affordances and exploring a list-view sidebar as an alternative way to review content.</p>
     <div class="comparison">
-     <div class="compare-side"><span class="label">Before / layered complexity</span><strong>Too much at once</strong><p>Several levels competed for attention without enough cues about their relationship.</p><div class="layer-stack"><span>Topic</span><span>Subtopic</span><span>Node</span><span>Q&amp;A / deeper content</span></div></div>
+     <div class="compare-side"><span class="label">Before / five visual layers</span><strong>Multiple levels compete</strong><p>Topic, Subtopic, Node, Q&amp;A and deeper content appear within one complex map.</p><div class="structure-stack"><span>Topic</span><span>Subtopic</span><span>Node</span><span>Q&amp;A</span><span>Deep content</span></div></div>
      <div class="compare-arrow">→</div>
-     <div class="compare-side after"><span class="label">Design direction / clearer hierarchy</span><strong>Reveal structure progressively</strong><p>Use consistent visual cues and an alternate list view to support scanning.</p><div class="layer-stack simple"><span>Topic / overview</span><span>Subtopic / focus</span><span>Node / detail</span></div></div>
+     <div class="compare-side after"><span class="label">Redesign / clearer hierarchy</span><strong>Make each level easier to scan</strong><p>Use clearer visual cues and an alternate list view to help users understand where they are.</p><div class="structure-stack clear"><span>Topic</span><span>Subtopic</span><span>Node / detail</span></div></div>
     </div>
    </div>
   </div>
@@ -222,9 +255,9 @@
     <p>I built a mid-fidelity prototype to make the confusing flow visible to the Product Owner. This shifted the conversation from adding instructions to questioning whether every layer was necessary.</p>
     <p>The team agreed to simplify the hierarchy. The revised direction gave Deep Dive a more distinct visual identity and explored a wider modal to provide more room for reading and writing.</p>
     <div class="comparison">
-     <div class="compare-side"><span class="label">Before / nested discussion</span><strong>Three layers to navigate</strong><p>Comment, Deep Dive and discussion actions were difficult to distinguish.</p><div class="layer-stack"><span>Comment</span><span>Deep Dive</span><span>Discussion / reply</span></div></div>
+     <div class="compare-side"><span class="label">Before / nested discussion</span><strong>Actions buried in layers</strong><p>Users had to move through nested comment and discussion levels to understand where to read or reply.</p><div class="thread-demo"><span>Comment thread</span><span>Deep Dive</span><span>Discussion / reply</span></div></div>
      <div class="compare-arrow">→</div>
-     <div class="compare-side after"><span class="label">Design direction / clearer roles</span><strong>Make each step legible</strong><p>Separate deeper reading from the act of contributing to a conversation.</p><div class="layer-stack simple"><span>Read / Deep Dive</span><span>Comment</span><span>Reply / participate</span></div></div>
+     <div class="compare-side after"><span class="label">Redesign / clearer roles</span><strong>Separate reading from replying</strong><p>Make Deep Dive a distinct reading space and clarify the route back to commenting.</p><div class="thread-demo clear"><span>Comment · read the thread</span><span>Deep Dive · explore context</span><span>Reply · add a viewpoint</span></div></div>
     </div>
    </div>
    <div>
