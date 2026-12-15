@@ -24,7 +24,7 @@
 .journey-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start;position:relative;padding:10px 0 6px}
 .journey-track:before{content:"";position:absolute;left:8%;right:8%;top:50px;height:2px;background:linear-gradient(90deg,#c9c7c0,#e2a08f,#c9c7c0);opacity:.8}
 .journey-node{position:relative;z-index:1;min-width:0;padding:0 8px 14px}
-.journey-node:nth-child(1){margin-top:72px}.journey-node:nth-child(2){margin-top:0}.journey-node:nth-child(3){margin-top:38px}.journey-node:nth-child(4){margin-top:76px}.journey-node:nth-child(5){margin-top:92px}
+.journey-node:nth-child(1){margin-top:129px}.journey-node:nth-child(2){margin-top:9px}.journey-node:nth-child(3){margin-top:79px}.journey-node:nth-child(4){margin-top:149px}.journey-node:nth-child(5){margin-top:189px}
 .journey-mood{width:78px;height:78px;border-radius:28px 35px 24px 38px;background:#f1d5d0;display:grid;place-items:center;font-size:39px;transform:rotate(-5deg);box-shadow:0 5px 0 rgba(25,25,25,.06);margin-bottom:16px}
 .journey-node:nth-child(2) .journey-mood{background:#dcebc4;transform:rotate(5deg);border-radius:35px 22px 36px 25px}
 .journey-node:nth-child(3) .journey-mood{background:#e7e5df;transform:rotate(-2deg)}
@@ -136,6 +136,71 @@
 .prototype-slot h3{font-size:24px;letter-spacing:-.05em;margin:0 0 6px}
 .prototype-slot p{font-size:12px;color:#765b69;margin:0}
 @media(max-width:800px){.journey-node:nth-child(n){transform:none}.journey-node:nth-child(1){margin-top:0}.journey-node:nth-child(2){margin-top:0}.journey-node:nth-child(3){margin-top:0}.journey-node:nth-child(4){margin-top:0}.journey-node:nth-child(5){margin-top:0}.prototype-slot{padding:26px 16px;min-height:300px}}
+/* Latest refinement: semantic journey curve and component specimens */
+.journey-track:before{display:none}
+.journey-track{min-height:430px}
+.journey-wave{position:absolute;left:0;top:0;width:100%;height:270px;overflow:visible;z-index:0;pointer-events:none}
+.journey-node{z-index:1}
+.demo-btn{border-radius:999px;padding:10px 18px;min-width:76px}
+.demo-btn.inactive,.demo-btn.hover,.demo-btn.focus,.demo-btn.pressed{border-radius:999px}
+.component-demo-grid{align-items:stretch}
+.component-showcase{background:#f7f8f6;border:1px solid rgba(25,25,25,.1);padding:24px;border-radius:18px}
+.component-showcase-head{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin-bottom:18px}
+.component-showcase-head strong{font-size:18px;letter-spacing:-.04em}
+.comment-confirmation{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #cfd9d7;border-radius:16px;padding:12px 16px;box-shadow:0 5px 16px rgba(20,50,55,.05)}
+.comment-confirmation .copy{flex:1;min-width:0;font-family:Raleway,sans-serif}
+.comment-confirmation strong{font:600 16px Raleway,sans-serif;display:block;color:#263b3d}
+.comment-confirmation small{font:400 12px Raleway,sans-serif;display:block;color:#687779;margin-top:4px}
+.comment-confirmation .check{font-size:20px;color:#68b9ad}
+.comment-composer{background:#fff;border:1px solid #d9dfdc;border-radius:12px;padding:20px 16px;display:flex;flex-direction:column;gap:24px}
+.comment-composer .field{height:36px;border:1px solid #dfe4e1;border-radius:9px;display:flex;align-items:center;padding:0 12px;font:11px Raleway,sans-serif;color:#a3aaa5}
+.comment-composer .textarea{height:78px;border:1px solid #dfe4e1;border-radius:9px;padding:12px;font:11px Raleway,sans-serif;color:#a3aaa5}
+.comment-composer .composer-foot{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.comment-composer .composer-foot small{font:9px var(--mono);color:#98a09b}
+.comment-composer .send{border:0;border-radius:999px;background:#12657b;color:white;padding:9px 18px;font:11px Raleway,sans-serif}
+.guide-status-list{background:#fff;border:1px solid #dedfda;border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:0}
+.guide-status-row{display:grid;grid-template-columns:20px 1fr auto;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eef0ed;font:12px Raleway,sans-serif;color:#354547}
+.guide-status-row:last-child{border-bottom:0}
+.guide-status-row .state-name{font:9px var(--mono);color:#87928d;text-align:right}
+.guide-status-row .status-mark{width:14px;height:14px;border:1.5px solid #58b9b0;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:9px}
+.guide-status-row.in-progress .status-mark{background:#58b9b0}
+.guide-status-row.finished .status-mark{background:#58b9b0}
+.guide-status-row.finished .status-mark:after{content:"✓"}
+.guide-status-row.step-progress .status-mark,.guide-status-row.step-unfinished .status-mark{width:8px;height:8px;margin-left:3px}
+.guide-status-row.step-progress .status-mark{background:#58b9b0}
+.guide-status-row.step-unfinished .status-mark{background:transparent}
+.icon-type-board{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.icon-board,.type-board{background:#fff;border:1px solid #e0e4e1;border-radius:14px;padding:18px}
+.icon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.icon-cell{min-height:72px;border:1px solid #edf0ed;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#17677a}
+.icon-cell b{font-size:20px;font-weight:500;line-height:1}
+.icon-cell span{font:8px var(--mono);color:#7b8987}
+.type-sample{padding:10px 0;border-bottom:1px solid #edf0ed}
+.type-sample:last-child{border-bottom:0}
+.type-sample .tag{font:8px var(--mono);color:#87928d;display:block;margin-bottom:4px}
+.type-sample.logo{font-size:26px;font-weight:700;letter-spacing:-.07em}
+.type-sample.heading{font-size:20px;font-weight:700;letter-spacing:-.05em}
+.type-sample.body{font:14px/1.35 Raleway,sans-serif}
+.type-sample.caption{font:11px/1.4 Raleway,sans-serif;color:#687779}
+.testing-section{background:#f8f7f2;border:1px solid rgba(25,25,25,.12);border-radius:22px;padding:28px;margin-top:36px}
+.testing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.testing-card{padding:20px;background:#fff;border-radius:16px;border:1px solid #ecebe5;min-height:164px}
+.testing-card .test-index{font:9px var(--mono);letter-spacing:.08em;color:#8c8880}
+.testing-card h3{font-size:20px;letter-spacing:-.045em;margin:15px 0 8px}
+.testing-card p{font-size:13px;line-height:1.5;color:#6c6962;margin:0}
+.testing-card blockquote{font-size:14px;line-height:1.35;margin:12px 0 0;padding-left:12px;border-left:2px solid #d5b1c1;color:#393632}
+.rating-split{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.rating-split span{background:#ecebe5;padding:7px 10px;border-radius:30px;font:9px var(--mono);color:#666}
+.priority-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.priority-card{padding:18px 18px 20px;background:#e6e4dc;border-radius:16px}
+.priority-card:nth-child(2){background:#e9e2e7}
+.priority-card:nth-child(3){background:#e4e8e0}
+.priority-card .priority{font:10px var(--mono);letter-spacing:.08em}
+.priority-card h3{font-size:22px;letter-spacing:-.05em;margin:13px 0 8px}
+.priority-card p{font-size:12px;line-height:1.5;color:#625f59;margin:0}
+.priority-card ul{padding-left:16px;margin:12px 0 0}
+.priority-card li{font-size:11px;line-height:1.45;margin:0 0 6px;color:#56534e}
+@media(max-width:800px){.journey-track{min-height:0}.journey-wave{display:none}.journey-node:nth-child(1),.journey-node:nth-child(2),.journey-node:nth-child(3),.journey-node:nth-child(4),.journey-node:nth-child(5){margin-top:0}.journey-node:nth-child(n){transform:none}.icon-type-board,.testing-grid,.priority-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -175,6 +240,10 @@
  <div class="journey-visual">
   <div class="visual-kicker">First-session journey / how the experience feels</div>
   <div class="journey-track">
+   <svg class="journey-wave" viewBox="0 0 1000 270" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M100 178 C165 160 222 52 300 58 S430 128 500 128 S630 198 700 198 S830 238 900 238" fill="none" stroke="#aaa69d" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="100" cy="178" r="5" fill="#d98c80"/><circle cx="300" cy="58" r="5" fill="#7da65b"/><circle cx="500" cy="128" r="5" fill="#aaa69d"/><circle cx="700" cy="198" r="5" fill="#d98c80"/><circle cx="900" cy="238" r="5" fill="#d98c80"/>
+   </svg>
    <article class="journey-node"><div class="journey-mood" aria-label="Confused">😕</div><span class="journey-stage">01 / ENTRY</span><h3>Landing Page</h3><p>Wants to understand what the platform offers and clicks Search.</p><span class="emotion">😕 Confused</span><p class="note">Pain point: unclear information, click targets and available services.</p></article>
    <article class="journey-node"><div class="journey-mood" aria-label="Interested">🤔</div><span class="journey-stage">02 / DISCOVERY</span><h3>First Exploration</h3><p>Searches tags, browses comments and follows related references.</p><span class="emotion">🙂 Interested</span><p class="note">Pain point: uneven layout, dense content and limited display area.</p></article>
    <article class="journey-node"><div class="journey-mood" aria-label="Thoughtful">😶</div><span class="journey-stage">03 / PARTICIPATION</span><h3>Attempt to Comment</h3><p>Wants to share a viewpoint and start a discussion.</p><span class="emotion">😶 Thoughtful</span><p class="note">Pain point: unsure when and how to post a comment.</p></article>
@@ -202,6 +271,38 @@
  </div>
 </section>
 
+<section class="shell section">
+ <div class="section-head"><h2>Test the map<br>before refining it.</h2><p>Before the later redesign, I reviewed feedback from testers using an earlier Knowledge Map model. The concept attracted interest, but its visual language and interaction rules were not consistently understood.</p></div>
+ <div class="testing-section">
+  <div class="visual-kicker">Earlier Knowledge Map / usability test findings</div>
+  <div class="testing-grid">
+   <article class="testing-card"><span class="test-index">01 / FIRST IMPRESSION</span><h3>A mental model was not forming consistently.</h3><p>Testers described the map in different ways — from “knowledge of different topics” to an interconnected mind map. Clarity ratings were split: 2 mostly clear and 2 somewhat unclear; confidence before tasks also varied.</p><blockquote>“What does it show?”</blockquote></article>
+   <article class="testing-card"><span class="test-index">02 / DISCOVERABILITY</span><h3>People were guessing what to click.</h3><p>One tester tried a parent topic, saw no response and did not initially try smaller nodes. Breadcrumbs were also perceived as non-clickable, despite the expectation that they should navigate between levels.</p><blockquote>“What was I supposed to do?”</blockquote></article>
+   <article class="testing-card"><span class="test-index">03 / VISUAL GRAMMAR</span><h3>Shapes and connecting lines needed explanation.</h3><p>Only one tester confidently explained the square → circle → hexagon hierarchy. Others were vague or unsure, and several asked what the connecting lines meant. A persistent legend and contextual tooltips were identified as missing explanation layers.</p></article>
+   <article class="testing-card"><span class="test-index">04 / SENSORY COMFORT</span><h3>Visual overload affected comfort as well as clarity.</h3><p>Testers mentioned too many colours, visual clutter and readability. Two neurodiverse testers described colour or sensory discomfort. Requested changes included lower visual density, clearer labels and the ability to focus on one path.</p></article>
+  </div>
+  <div class="research-bottom" style="margin-top:18px">
+   <div class="testing-card">
+    <span class="test-index">05 / RELATIONSHIPS</span><h3>Relationships were visible, but took effort.</h3>
+    <p>All testers eventually said they could see relationships, but two said it took effort. This suggested that the relationship view needed a clearer prompt and a more explicit way to activate it.</p>
+    <blockquote>“I don’t understand this question.”</blockquote>
+   </div>
+   <div class="testing-card">
+    <span class="test-index">WHAT THIS CHANGED</span><h3>Not just a visual refresh.</h3>
+    <p>The findings pointed to four experience needs: explain the map’s structure, make interactions predictable, reduce visual noise and give users control over what they focus on.</p>
+    <div class="rating-split"><span>Understand</span><span>Discover</span><span>Focus</span><span>Navigate</span></div>
+   </div>
+  </div>
+ </div>
+ <div style="margin-top:28px">
+  <div class="visual-kicker">Prioritised next-iteration opportunities / discussion backlog</div>
+  <div class="priority-grid">
+   <article class="priority-card"><span class="priority">P0 / CLARITY FIRST</span><h3>Make the map self-explanatory</h3><p>Help first-time users understand what they are seeing and what to do next.</p><ul><li>Guide: macro area → macro topic → subtopic → node / Q&amp;A.</li><li>Persistent legend, shape tooltips and inline interaction hints.</li><li>Clarify click affordances for parent topics and breadcrumbs.</li><li>Explain zoom, pan, hover and relationship paths; include “Don’t show again”.</li></ul></article>
+   <article class="priority-card"><span class="priority">P1 / REDUCE OVERLOAD</span><h3>Give users control of focus</h3><p>Support different visual comfort needs and make the map easier to scan.</p><ul><li>Expand Focus Mode for macro topic, subtopic and topic views.</li><li>Highlight selected node, neighbours and relevant edges; offer 1-hop / 2-hop radius.</li><li>Show-labels and connected-nodes toggles; node-density control.</li><li>Default, low-saturation and high-contrast themes; improve label collision and readability.</li></ul></article>
+   <article class="priority-card"><span class="priority">P2 / MEASURE & LEARN</span><h3>Validate task clarity</h3><p>Move from subjective feedback to measurable signals and a repeatable follow-up test.</p><ul><li>Clarify “Show relationships” with an explanatory prompt.</li><li>Track first-click time, zoom / pan, node expansion, breadcrumb clicks, rage clicks and drop-off.</li><li>Repeat the same tasks with onboarding, legend and Focus Mode.</li><li>Target 8–12 testers for the follow-up micro-test.</li></ul></article>
+  </div>
+ </div>
+</section>
 <section class="shell section">
  <div class="decision">
   <h3>A guide was requested.<br>But was it the right first step?</h3>
@@ -293,58 +394,71 @@
   <article class="rule"><b>01 / Reuse patterns</b><p>Build shared components for buttons, status indicators, progress states and icons instead of styling each screen independently.</p></article>
   <article class="rule"><b>02 / Define behaviour</b><p>Document default, inactive, hover, focus and pressed states so controls respond consistently and predictably.</p></article>
   <article class="rule"><b>03 / Set spacing rules</b><p>Use Auto Layout, defined padding and consistent gaps to keep components aligned and easier to maintain.</p></article>
-  <article class="rule"><b>04 / Build reusable patterns</b><p>Keep shared components consistent across different product areas, so the same visual language can support multiple user tasks.</p></article>
+  <article class="rule"><b>04 / Plan beyond desktop</b><p>Consider how shared components and navigation could adapt to mobile ahead of the roadmap, reducing later rework and surfacing constraints early.</p></article>
  </div>
  <div class="component-showcase">
-  <div class="component-showcase-head"><strong>Component / real interface examples</strong></div>
+  <div class="component-showcase-head"><strong>Component specimens</strong><span class="mono">Real interface patterns, states and visual rules</span></div>
   <div class="component-demo-grid">
    <div class="demo-block">
-    <div class="demo-label">Comment submitted / confirmation component</div>
-    <div style="display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #cfd9d7;border-radius:16px;padding:12px 16px;box-shadow:0 5px 16px rgba(20,50,55,.06)">
-     <div style="flex:1;min-width:0"><div style="font:600 16px Raleway,sans-serif;color:#263b3d">Comment submitted successfully!</div><div style="font:400 12px Raleway,sans-serif;color:#687779;margin-top:4px">Your comment will appear once approved.</div></div>
-     <span style="font-size:20px;color:#68b9ad">✓</span>
+    <div class="demo-label">01 / Comment confirmation</div>
+    <div class="comment-confirmation">
+     <div class="copy"><strong>Comment submitted successfully!</strong><small>Your comment will appear once approved.</small></div>
+     <span class="check">✓</span>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px">
-     <div><div style="font:9px var(--mono);color:var(--muted);margin-bottom:7px">TYPOGRAPHY</div><div style="font:600 16px Raleway,sans-serif">SemiBold · 16</div><div style="font:400 12px Raleway,sans-serif;color:var(--muted)">Regular · 12</div></div>
-     <div><div style="font:9px var(--mono);color:var(--muted);margin-bottom:7px">RADIUS / PADDING</div><div style="display:flex;gap:8px;align-items:center"><div style="width:46px;height:36px;border:1px solid #aabbb9;border-radius:16px;background:#f0f5f3"></div><div style="font:11px var(--mono)">16px</div></div><div style="font:10px var(--mono);color:var(--muted);margin-top:5px">12px · 16px</div></div>
-    </div>
+    <div class="component-annotation"><span>Radius · 16px</span><span>Padding · 12px 16px</span><span>Gap · 8px</span></div>
    </div>
    <div class="demo-block">
-    <div class="demo-label">Button states / submit comment</div>
-    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
-     <button class="demo-btn">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Default</span>
-     <button class="demo-btn inactive">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Inactive</span>
-     <button class="demo-btn hover">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Hover</span>
-     <button class="demo-btn focus">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Focus</span>
-     <button class="demo-btn pressed">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Pressed</span>
+    <div class="demo-label">02 / Sent Comment component</div>
+    <div class="comment-composer">
+     <div class="field">＋ Add a comment...</div>
+     <div class="textarea">Share your thoughts...</div>
+     <div class="composer-foot"><small>0 / 500</small><button class="send">Submit ↗</button></div>
     </div>
-    <div style="display:flex;gap:8px;align-items:center;margin-top:22px">
-     <div style="height:36px;width:90px;border-radius:12px;background:#12657b"></div><div style="font:10px var(--mono);color:var(--muted)">Radius 12px · Padding 12px 20px 16px</div>
-    </div>
+    <div class="component-annotation"><span>Radius · 12px</span><span>Padding · 20px 16px</span><span>Gap · 24px</span></div>
    </div>
   </div>
   <div class="component-demo-grid" style="margin-top:14px">
    <div class="demo-block">
-    <div class="demo-label">Status / Knowledge Map</div>
-    <div style="display:flex;flex-direction:column;gap:11px;background:#fff;border:1px solid #dedfda;border-radius:12px;padding:18px 20px">
-     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;border:1.5px solid #58b9b0;border-radius:50%;display:inline-block"></span>Unfinished</div>
-     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;background:#58b9b0;border-radius:50%;display:inline-block"></span>In Progress</div>
-     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;background:#58b9b0;border-radius:50%;display:grid;place-items:center;color:white;font-size:10px">✓</span>Finished</div>
-     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:7px;height:7px;background:#58b9b0;border-radius:50%;display:inline-block;margin:0 3.5px"></span>In Progress (steps)</div>
-     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:7px;height:7px;border:1px solid #58b9b0;border-radius:50%;display:inline-block;margin:0 3.5px"></span>Unfinished (steps)</div>
+    <div class="demo-label">03 / Button states · pill-shaped control</div>
+    <div class="button-states">
+     <button class="demo-btn">Submit</button><span class="state-name">Default</span>
+     <button class="demo-btn inactive">Submit</button><span class="state-name">Inactive</span>
+     <button class="demo-btn hover">Submit</button><span class="state-name">Hover</span>
+     <button class="demo-btn focus">Submit</button><span class="state-name">Focus</span>
+     <button class="demo-btn pressed">Submit</button><span class="state-name">Pressed</span>
     </div>
    </div>
    <div class="demo-block">
-    <div class="demo-label">Auto Layout / spacing & structure</div>
-    <div style="background:#fff;border:1px solid #dedfda;border-radius:12px;padding:12px 20px 16px">
-     <div style="display:flex;gap:8px;align-items:center">
-      <div style="width:26px;height:26px;border-radius:7px;background:#dcece9"></div><div style="width:26px;height:26px;border-radius:7px;background:#dcece9"></div><div style="width:26px;height:26px;border-radius:7px;background:#dcece9"></div>
-     </div>
-     <div style="display:flex;justify-content:space-between;gap:8px;margin-top:15px;font:10px var(--mono);color:#657675"><span>12px top</span><span>20px sides</span><span>16px bottom</span></div>
-     <div style="height:1px;background:#dce2df;margin:12px 0"></div>
-     <div style="display:flex;gap:8px;align-items:center"><span style="width:25px;height:25px;border-radius:7px;background:#dcece9"></span><span style="font:10px var(--mono);color:#657675">8px item gap</span></div>
-     <div style="font:10px var(--mono);color:#657675;margin-top:10px">Border radius 12px · Auto Layout</div>
+    <div class="demo-label">04 / Guide status · Knowledge Map step</div>
+    <div class="guide-status-list">
+     <div class="guide-status-row"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">Unfinished</span></div>
+     <div class="guide-status-row in-progress"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">In Progress</span></div>
+     <div class="guide-status-row finished"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">Finished</span></div>
+     <div class="guide-status-row step-progress"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">In Progress (steps)</span></div>
+     <div class="guide-status-row step-unfinished"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">Unfinished (steps)</span></div>
     </div>
+   </div>
+  </div>
+  <div class="icon-type-board" style="margin-top:14px">
+   <div class="icon-board">
+    <div class="demo-label">05 / Product icon family</div>
+    <div class="icon-grid">
+     <div class="icon-cell"><b>⌕</b><span>Search</span></div>
+     <div class="icon-cell"><b>◇</b><span>Knowledge map</span></div>
+     <div class="icon-cell"><b>⇧</b><span>Upload</span></div>
+     <div class="icon-cell"><b>♧</b><span>Bookmark</span></div>
+     <div class="icon-cell"><b>♢</b><span>Notification</span></div>
+     <div class="icon-cell"><b>⚙</b><span>Settings</span></div>
+     <div class="icon-cell"><b>＋</b><span>Zoom in</span></div>
+     <div class="icon-cell"><b>?</b><span>Help</span></div>
+    </div>
+   </div>
+   <div class="type-board">
+    <div class="demo-label">06 / Typographic hierarchy</div>
+    <div class="type-sample logo"><span class="tag">Brand / display</span>QuTii</div>
+    <div class="type-sample heading"><span class="tag">Heading</span>Explore a topic</div>
+    <div class="type-sample body"><span class="tag">Body</span>Browse related knowledge and perspectives.</div>
+    <div class="type-sample caption"><span class="tag">Caption</span>Supporting information · Secondary label</div>
    </div>
   </div>
  </div>
@@ -379,7 +493,7 @@
  <div class="reflection"><h3>What I learned</h3><p>In a complex product, clarity is often a sequencing problem. Adding guidance can help, but only when the underlying journey is stable enough to explain. By first improving information architecture and simplifying interactions, I could make the product easier to navigate — and make the guide more useful when it arrived.</p></div>
 </section>
 
-<section class="shell next"><div><span class="mono">NEXT / UX/UI DESIGN</span><h2>More projects<br>coming into focus.</h2></div><a href="/#work">Back to selected work ↗</a></section>
+<section class="shell next"><div><span class="mono">NEXT / UX/UI DESIGN</span><h2>More projects<br>coming into focus.</h2></div><a href="../#work">Back to selected work ↗</a></section>
 </main>
 <footer><div class="shell footer-inner"><span>YIFAN KONG / EXPERIENCE DESIGNER</span><span>DESIGNED WITH CLARITY · BUILT WITH CARE</span></div></footer>
 </body>
