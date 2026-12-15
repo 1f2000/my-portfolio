@@ -201,7 +201,15 @@
 .priority-card ul{padding-left:16px;margin:12px 0 0}
 .priority-card li{font-size:11px;line-height:1.45;margin:0 0 6px;color:#56534e}
 @media(max-width:800px){.journey-track{min-height:0}.journey-wave{display:none}.journey-node:nth-of-type(1),.journey-node:nth-of-type(2),.journey-node:nth-of-type(3),.journey-node:nth-of-type(4),.journey-node:nth-of-type(5){margin-top:0}.journey-node:nth-of-type(n){transform:none}.icon-type-board,.testing-grid,.priority-grid{grid-template-columns:1fr}}
-.icon-cell svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+.icon-cell svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.role-summary{margin-top:22px;padding:18px 20px;background:#f8f7f2;border:1px solid rgba(25,25,25,.12);border-radius:16px}
+.role-summary .mono{font:9px var(--mono);letter-spacing:.1em;color:var(--muted)}
+.role-summary p{font-size:14px;line-height:1.55;max-width:900px;margin:9px 0 0;color:#45423d}
+.evidence-link{margin:16px 0 18px;padding:13px 15px;background:#f6f2f3;border-left:3px solid #d8b9c8;border-radius:0 12px 12px 0}
+.evidence-link .mono{font:9px var(--mono);letter-spacing:.08em;color:#77716f}
+.evidence-link p{font-size:12px;line-height:1.45;color:#5e5957;margin:6px 0 0}
+@media(max-width:800px){.role-summary{padding:16px}.evidence-link{margin:12px 0}}
+</style>
 </head>
 <body>
 <header class="shell topbar"><a class="wordmark" href="../">yifan kong<span style="color:var(--orange)">.</span></a><a class="back" href="../#work">← Back to selected work</a></header>
@@ -214,10 +222,14 @@
   <p class="hero-aside">QuTii is a knowledge-discovery platform for researchers and professionals. I worked across its Search Landing Page, Knowledge Map, Comment System, Onboarding / Guide and Design System, collaborating closely with the Product Owner and Engineering team.</p>
  </div>
  <div class="meta-grid">
-  <div class="meta-item"><span class="mono">ROLE</span><strong>UX/UI Designer</strong></div>
+  <div class="meta-item"><span class="mono">ROLE</span><strong>Sole UX/UI Designer during my involvement</strong></div>
   <div class="meta-item"><span class="mono">PRODUCT</span><strong>Knowledge discovery platform</strong></div>
-  <div class="meta-item"><span class="mono">COLLABORATION</span><strong>Product · Engineering</strong></div>
-  <div class="meta-item"><span class="mono">SCOPE</span><strong>Web experience · Design system</strong></div>
+  <div class="meta-item"><span class="mono">COLLABORATION</span><strong>Product Owner · Developers</strong></div>
+  <div class="meta-item"><span class="mono">SCOPE</span><strong>Research · UX/UI · Prototyping · Design system</strong></div>
+ </div>
+ <div class="role-summary">
+  <span class="mono">MY CONTRIBUTION</span>
+  <p>I owned the product’s UX/UI design during my involvement: analysing user-test feedback, refining interface and interaction logic, redesigning key journeys, building prototypes and coordinating design decisions directly with the Product Owner and developers.</p>
  </div>
 </section>
 
@@ -241,8 +253,8 @@
   <div class="visual-kicker">First-session journey / how the experience feels</div>
   <div class="journey-track">
    <svg class="journey-wave" viewBox="0 0 1000 270" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M100 178 C165 160 222 52 300 58 S430 128 500 128 S630 198 700 198 S830 238 900 238" fill="none" stroke="#aaa69d" stroke-width="2.2" stroke-linecap="round"/>
-    <circle cx="100" cy="178" r="5" fill="#d98c80"/><circle cx="300" cy="58" r="5" fill="#7da65b"/><circle cx="500" cy="128" r="5" fill="#aaa69d"/><circle cx="700" cy="198" r="5" fill="#d98c80"/><circle cx="900" cy="238" r="5" fill="#d98c80"/>
+    <path d="M100 178 C165 160 222 52 300 58 S430 128 500 128 S630 198 700 198 S845 238 930 238" fill="none" stroke="#aaa69d" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="100" cy="178" r="5" fill="#d98c80"/><circle cx="300" cy="58" r="5" fill="#7da65b"/><circle cx="500" cy="128" r="5" fill="#aaa69d"/><circle cx="700" cy="198" r="5" fill="#d98c80"/><circle cx="930" cy="238" r="5" fill="#d98c80"/>
    </svg>
    <article class="journey-node"><div class="journey-mood" aria-label="Confused">😕</div><span class="journey-stage">01 / ENTRY</span><h3>Landing Page</h3><p>Wants to understand what the platform offers and clicks Search.</p><span class="emotion">😕 Confused</span><p class="note">Pain point: unclear information, click targets and available services.</p></article>
    <article class="journey-node"><div class="journey-mood" aria-label="Interested">🤔</div><span class="journey-stage">02 / DISCOVERY</span><h3>First Exploration</h3><p>Searches tags, browses comments and follows related references.</p><span class="emotion">🙂 Interested</span><p class="note">Pain point: uneven layout, dense content and limited display area.</p></article>
@@ -272,24 +284,25 @@
 </section>
 
 <section class="shell section">
- <div class="section-head"><h2>Test the map<br>before refining it.</h2><p>Before the later redesign, I reviewed feedback from testers using an earlier Knowledge Map model. Testers described the concept as “creative”, “cool” and “engaging”, and most could use it. The gap was the explanation layer: people were often relying on guesswork to understand the map and its interactions.</p></div>
+ <div class="section-head"><h2>Test the map<br>before refining it.</h2><p>Six people tested the earlier Knowledge Map remotely. The concept felt engaging, but users still had to guess how its structure and interactions worked.</p></div>
  <div class="testing-section">
-  <div class="visual-kicker">Earlier Knowledge Map / usability test findings</div>
+  <div class="visual-kicker">6 participants · 4 students · 2 researchers · Remote moderated sessions · Live discussion</div>
+  <div class="visual-kicker" style="margin-top:18px">Earlier Knowledge Map / key findings</div>
   <div class="testing-grid">
-   <article class="testing-card"><span class="test-index">01 / FIRST IMPRESSION</span><h3>A mental model was not forming consistently.</h3><p>Testers described the map in different ways — from “knowledge of different topics” to an interconnected mind map. Clarity ratings were split: 2 mostly clear and 2 somewhat unclear; confidence before tasks also varied.</p><blockquote>“What does it show?”</blockquote></article>
-   <article class="testing-card"><span class="test-index">02 / DISCOVERABILITY</span><h3>People were guessing what to click.</h3><p>One tester tried a parent topic, saw no response and did not initially try smaller nodes. Breadcrumbs looked like location labels rather than interactive navigation, even though testers expected to use them to move back through the hierarchy. This was a perceived affordance problem, not proof that the breadcrumb function itself was disabled.</p><blockquote>“What was I supposed to do?”</blockquote></article>
-   <article class="testing-card"><span class="test-index">03 / VISUAL GRAMMAR</span><h3>Shapes and connecting lines needed explanation.</h3><p>Only one tester confidently explained the square → circle → hexagon hierarchy. Others were vague or unsure, and several asked what the connecting lines meant. A persistent legend and contextual tooltips were identified as missing explanation layers.</p></article>
-   <article class="testing-card"><span class="test-index">04 / SENSORY COMFORT</span><h3>Visual overload affected comfort as well as clarity.</h3><p>Testers mentioned too many colours, visual clutter and readability. Two neurodiverse testers described colour or sensory discomfort. Requested changes included lower visual density, clearer labels and the ability to focus on one path.</p></article>
+   <article class="testing-card"><span class="test-index">01 / FIRST IMPRESSION</span><h3>The map was not self-explanatory.</h3><p>People described it differently; clarity was mixed (2 mostly clear, 2 somewhat unclear).</p><blockquote>“What does it show?”</blockquote></article>
+   <article class="testing-card"><span class="test-index">02 / DISCOVERABILITY</span><h3>Clickability was easy to miss.</h3><p>Parent topics and breadcrumbs did not consistently look interactive, so users were unsure where to click or how to move back.</p><blockquote>“What was I supposed to do?”</blockquote></article>
+   <article class="testing-card"><span class="test-index">03 / VISUAL GRAMMAR</span><h3>Shapes and links lacked meaning.</h3><p>Only one tester explained the square → circle → hexagon hierarchy confidently; others asked what the shapes and connecting lines represented.</p></article>
+   <article class="testing-card"><span class="test-index">04 / SENSORY COMFORT</span><h3>Visual density affected comfort.</h3><p>Testers raised colour discomfort, clutter and readability; two neurodiverse testers reported sensory discomfort.</p></article>
   </div>
   <div class="research-bottom" style="margin-top:18px">
    <div class="testing-card">
-    <span class="test-index">05 / RELATIONSHIPS</span><h3>Relationships were visible, but took effort.</h3>
-    <p>All testers eventually said they could see relationships, but two said it took effort. This suggested that the relationship view needed a clearer prompt and a more explicit way to activate it.</p>
+    <span class="test-index">05 / RELATIONSHIPS</span><h3>Relationships took effort to read.</h3>
+    <p>Everyone could eventually see connections, but two testers said it took effort.</p>
     <blockquote>“I don’t understand this question.”</blockquote>
    </div>
    <div class="testing-card">
-    <span class="test-index">WHAT THIS CHANGED</span><h3>Not just a visual refresh.</h3>
-    <p>The findings pointed to four experience needs: explain the map’s structure, make interactions predictable, reduce visual noise and give users control over what they focus on.</p>
+    <span class="test-index">WHAT THIS CHANGED</span><h3>Make the map easier to understand.</h3>
+    <p>Prioritise clearer hierarchy, visible interactions, a lighter visual load and user-controlled focus.</p>
     <div class="rating-split"><span>Understand</span><span>Discover</span><span>Focus</span><span>Navigate</span></div>
    </div>
   </div>
@@ -297,22 +310,21 @@
  <div style="margin-top:28px">
   <div class="visual-kicker">Prioritised next-iteration opportunities / discussion backlog</div>
   <div class="priority-grid">
-   <article class="priority-card"><span class="priority">P0 / CLARITY FIRST</span><h3>Make the map self-explanatory</h3><p>Help first-time users understand what they are seeing and what to do next.</p><ul><li>Explain the hierarchy: macro area → macro topic → subtopic → node / Q&amp;A.</li><li>Persistent mini legend, shape tooltips and inline copy such as “Tip: click any node to expand”.</li><li>Make parent topics clickable when they look navigational; make breadcrumbs clearly interactive.</li><li>Show how to click, zoom, pan and hover; explain relationship paths and include “Don’t show again”.</li></ul></article>
-   <article class="priority-card"><span class="priority">P1 / REDUCE OVERLOAD</span><h3>Give users control of focus</h3><p>Support different visual comfort needs and make the map easier to scan.</p><ul><li>Bring the existing Subtopic / Topic Focus Mode forward and make Macro Area, Macro Topic and Subtopic view selection more prominent.</li><li>On selection, dim unrelated content and retain the node, neighbours and relevant edges; offer 1-hop / 2-hop radius.</li><li>Add Show labels / Show only connected nodes toggles, a node-density slider, and options to hide toolbars or the legend.</li><li>Offer Default, Low-saturation and High-contrast themes; improve label scaling, collision handling, and search-to-highlight.</li></ul></article>
-   <article class="priority-card"><span class="priority">P2 / MEASURE & LEARN</span><h3>Validate task clarity</h3><p>Move from subjective feedback to measurable signals and a repeatable follow-up test.</p><ul><li>Clarify “Show relationships” with an explanatory prompt.</li><li>Track first-click time, zoom / pan, node expansion, breadcrumb clicks, rage clicks and drop-off.</li><li>Repeat the same tasks with onboarding, legend and Focus Mode.</li><li>Target 8–12 testers for the follow-up micro-test.</li></ul></article>
-  </div>
- </div>
+   <article class="priority-card"><span class="priority">P0 / CLARITY</span><h3>Explain the map</h3><p>Help first-time users understand the structure and what they can do.</p><ul><li>Show the hierarchy and add a persistent legend.</li><li>Clarify clickable nodes, breadcrumbs and map controls.</li></ul></article>
+   <article class="priority-card"><span class="priority">P1 / FOCUS</span><h3>Reduce visual load</h3><p>Make complex information easier and more comfortable to explore.</p><ul><li>Promote topic-level Focus Mode and connected-node views.</li><li>Offer clearer labels, adjustable density and calmer colour themes.</li></ul></article>
+   <article class="priority-card"><span class="priority">P2 / VALIDATION</span><h3>Measure improvement</h3><p>Check whether the revised experience removes guesswork.</p><ul><li>Track first clicks, node exploration and navigation behaviour.</li><li>Repeat key tasks with onboarding and the legend in place.</li></ul></article>
+  </div></div>
 </section>
 <section class="shell section">
  <div class="decision">
-  <h3>A guide was requested.<br>But was it the right first step?</h3>
+  <h3>I joined to make a guide.<br>Testing revealed a bigger problem.</h3>
   <div class="decision-copy">
-   <p>The Product Owner initially asked for a web guide because the platform felt too complicated. As the product flows and pages were still changing, I recognised that building a fixed onboarding flow too early would risk explaining interactions that were not yet stable.</p>
-   <p>My approach was to address the underlying experience first: clarify the landing page, reorganise the main navigation and reduce friction in the Knowledge Map and discussion flow. Once the core structure was clearer, I returned to the guide and aligned it with the updated experience.</p>
+   <p>I initially joined after the Product Owner asked for a web guide. During six remote, moderated user-testing sessions, I saw that users were not simply missing instructions: they were struggling to understand the map’s hierarchy, visual language and interactive elements.</p>
+   <p>The platform was still evolving and had no UX/UI designer. I shared this diagnosis with the Product Owner and proposed improving the product experience before documenting it. I then took ownership of the design workstream, expanding from the guide into the Landing Page, Knowledge Map, Comment System and shared UI patterns.</p>
    <div class="sequence">
-    <div class="sequence-card"><span class="mono">FIRST</span><b>Clarify</b><p>Make the core entry point and product value easier to understand.</p></div>
-    <div class="sequence-card"><span class="mono">THEN</span><b>Stabilise</b><p>Refine the key journeys, hierarchy and interaction patterns.</p></div>
-    <div class="sequence-card"><span class="mono">AFTER</span><b>Guide</b><p>Explain the product using a flow that reflects the current experience.</p></div>
+    <div class="sequence-card"><span class="mono">01 / LISTEN</span><b>Test</b><p>Understand where people hesitate, guess or lose their way.</p></div>
+    <div class="sequence-card"><span class="mono">02 / REFRAME</span><b>Improve</b><p>Clarify the product structure and key interaction flows.</p></div>
+    <div class="sequence-card"><span class="mono">03 / EXPLAIN</span><b>Guide</b><p>Build guidance around a clearer, more stable experience.</p></div>
    </div>
   </div>
  </div>
@@ -326,6 +338,7 @@
   <div class="work-grid">
    <div class="work-copy">
     <h4>Make Search the obvious first action.</h4>
+    <div class="evidence-link"><span class="mono">TEST SIGNAL / FIRST IMPRESSION</span><p>Users needed a clearer starting point and a better explanation of what the platform offered.</p></div>
     <p>The original experience did not give users a dedicated landing page. The Knowledge Map carried much of the first impression, while the platform’s core value and available actions were difficult to scan.</p>
     <p>I shifted the hierarchy towards Search, then used trending keywords to offer a more guided way into discovery. Supporting content explains three reasons to continue: <b>Beyond Search</b>, <b>Compare Perspectives</b> and <b>Trusted Knowledge</b>.</p>
     <div class="comparison">
@@ -350,6 +363,7 @@
    </div>
    <div class="work-copy">
     <h4>Turn a dense map into a navigable hierarchy.</h4>
+    <div class="evidence-link"><span class="mono">TEST SIGNAL / UNDERSTANDING & DISCOVERABILITY</span><p>Mixed mental models, unclear shape meanings and uncertain click targets pointed to a need for a clearer visual grammar.</p></div>
     <p>The map could expose up to five visual layers. Users found the visual language and hierarchy difficult to interpret, and interactive elements did not always read as interactive.</p>
     <p>I focused on making the hierarchy easier to scan: simplifying node styles, clarifying the relationship between levels, improving the legend and hover / click affordances, and exploring a list-view sidebar as an alternative way to review content.</p>
     <div class="comparison">
@@ -366,6 +380,7 @@
   <div class="work-grid">
    <div class="work-copy">
     <h4>Reduce the effort required to follow a conversation.</h4>
+    <div class="evidence-link"><span class="mono">DESIGN DIAGNOSIS / DISCUSSION FLOW</span><p>Review of the nested discussion flow showed that Comment and Deep Dive needed clearer, more distinct roles.</p></div>
     <p>The comment experience had three nested layers. Users found it difficult to distinguish the Comment page from Deep Dive and were unsure where or how to contribute.</p>
     <p>I built a mid-fidelity prototype to make the confusing flow visible to the Product Owner. This shifted the conversation from adding instructions to questioning whether every layer was necessary.</p>
     <p>The team agreed to simplify the hierarchy. The revised direction gave Deep Dive a more distinct visual identity and explored a wider modal to provide more room for reading and writing.</p>
@@ -397,68 +412,57 @@
   <article class="rule"><b>04 / Plan beyond desktop</b><p>Consider how shared components and navigation could adapt to mobile ahead of the roadmap, reducing later rework and surfacing constraints early.</p></article>
  </div>
  <div class="component-showcase">
-  <div class="component-showcase-head"><strong>Component specimens</strong><span class="mono">Real interface patterns, states and visual rules</span></div>
+  <div class="component-showcase-head"><strong>Component / real interface examples</strong></div>
   <div class="component-demo-grid">
    <div class="demo-block">
-    <div class="demo-label">01 / Comment confirmation</div>
-    <div class="comment-confirmation">
-     <div class="copy"><strong>Comment submitted successfully!</strong><small>Your comment will appear once approved.</small></div>
-     <span class="check">✓</span>
+    <div class="demo-label">Comment submitted / confirmation component</div>
+    <div style="display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #cfd9d7;border-radius:16px;padding:12px 16px;box-shadow:0 5px 16px rgba(20,50,55,.06)">
+     <div style="flex:1;min-width:0"><div style="font:600 16px Raleway,sans-serif;color:#263b3d">Comment submitted successfully!</div><div style="font:400 12px Raleway,sans-serif;color:#687779;margin-top:4px">Your comment will appear once approved.</div></div>
+     <span style="font-size:20px;color:#68b9ad">✓</span>
     </div>
-    <div class="component-annotation"><span>Radius · 16px</span><span>Padding · 12px 16px</span><span>Gap · 8px</span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px">
+     <div><div style="font:9px var(--mono);color:var(--muted);margin-bottom:7px">TYPOGRAPHY</div><div style="font:600 16px Raleway,sans-serif">SemiBold · 16</div><div style="font:400 12px Raleway,sans-serif;color:var(--muted)">Regular · 12</div></div>
+     <div><div style="font:9px var(--mono);color:var(--muted);margin-bottom:7px">RADIUS / PADDING</div><div style="display:flex;gap:8px;align-items:center"><div style="width:46px;height:36px;border:1px solid #aabbb9;border-radius:16px;background:#f0f5f3"></div><div style="font:11px var(--mono)">16px</div></div><div style="font:10px var(--mono);color:var(--muted);margin-top:5px">12px · 16px</div></div>
+    </div>
    </div>
    <div class="demo-block">
-    <div class="demo-label">02 / Sent Comment component</div>
-    <div class="comment-composer">
-     <div class="field">＋ Add a comment...</div>
-     <div class="textarea">Share your thoughts...</div>
-     <div class="composer-foot"><small>0 / 500</small><button class="send">Submit ↗</button></div>
+    <div class="demo-label">Button states / submit comment</div>
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+     <button class="demo-btn">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Default</span>
+     <button class="demo-btn inactive">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Inactive</span>
+     <button class="demo-btn hover">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Hover</span>
+     <button class="demo-btn focus">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Focus</span>
+     <button class="demo-btn pressed">Submit</button><span style="font:10px var(--mono);color:var(--muted)">Pressed</span>
     </div>
-    <div class="component-annotation"><span>Radius · 12px</span><span>Padding · 20px 16px</span><span>Gap · 24px</span></div>
+    <div style="display:flex;gap:8px;align-items:center;margin-top:22px">
+     <div style="height:36px;width:90px;border-radius:999px;background:#12657b"></div><div style="font:10px var(--mono);color:var(--muted)">Pill radius · Padding 20px 16px</div>
+    </div>
    </div>
   </div>
   <div class="component-demo-grid" style="margin-top:14px">
    <div class="demo-block">
-    <div class="demo-label">03 / Button states · pill-shaped control</div>
-    <div class="button-states">
-     <button class="demo-btn">Submit</button><span class="state-name">Default</span>
-     <button class="demo-btn inactive">Submit</button><span class="state-name">Inactive</span>
-     <button class="demo-btn hover">Submit</button><span class="state-name">Hover</span>
-     <button class="demo-btn focus">Submit</button><span class="state-name">Focus</span>
-     <button class="demo-btn pressed">Submit</button><span class="state-name">Pressed</span>
+    <div class="demo-label">Status / Knowledge Map guide</div>
+    <div style="display:flex;flex-direction:column;gap:11px;background:#fff;border:1px solid #dedfda;border-radius:12px;padding:18px 20px">
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;border:1.5px solid #58b9b0;border-radius:50%;display:inline-block;flex:none"></span>Unfinished</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;background:#58b9b0;border-radius:50%;display:inline-block;flex:none"></span>In Progress</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:14px;height:14px;background:#58b9b0;border-radius:50%;display:grid;place-items:center;color:white;font-size:10px;flex:none">✓</span>Finished</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:7px;height:7px;background:#58b9b0;border-radius:50%;display:inline-block;margin:0 3.5px;flex:none"></span>In Progress (steps)</div>
+     <div style="display:flex;align-items:center;gap:12px;font:12px Raleway,sans-serif"><span style="width:7px;height:7px;border:1px solid #58b9b0;border-radius:50%;display:inline-block;margin:0 3.5px;flex:none"></span>Unfinished (steps)</div>
     </div>
    </div>
    <div class="demo-block">
-    <div class="demo-label">04 / Guide status · Knowledge Map step</div>
-    <div class="guide-status-list">
-     <div class="guide-status-row"><span class="state-name">Unfinished</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
-     <div class="guide-status-row in-progress"><span class="state-name">In Progress</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
-     <div class="guide-status-row finished"><span class="state-name">Finished</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
-     <div class="guide-status-row step-progress"><span class="state-name">In Progress (steps)</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
-     <div class="guide-status-row step-unfinished"><span class="state-name">Unfinished (steps)</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
+    <div class="demo-label">Typography / hierarchy in use</div>
+    <div style="background:#fff;border:1px solid #dedfda;border-radius:12px;padding:18px 20px">
+     <div style="font:9px var(--mono);color:var(--muted);margin-bottom:8px">DISPLAY / BRAND</div>
+     <div style="font:700 27px/1 Raleway,sans-serif;letter-spacing:-.06em;color:#263b3d">QuTii</div>
+     <div style="height:1px;background:#e5e8e5;margin:14px 0"></div>
+     <div style="font:9px var(--mono);color:var(--muted);margin-bottom:5px">HEADING / 20</div>
+     <div style="font:700 20px/1.15 Raleway,sans-serif;letter-spacing:-.04em">Explore a topic</div>
+     <div style="font:9px var(--mono);color:var(--muted);margin:12px 0 5px">BODY / 14</div>
+     <div style="font:400 14px/1.4 Raleway,sans-serif;color:#354547">Browse related knowledge and perspectives.</div>
+     <div style="font:9px var(--mono);color:var(--muted);margin:12px 0 5px">CAPTION / 12</div>
+     <div style="font:400 12px/1.4 Raleway,sans-serif;color:#687779">Supporting information · Secondary label</div>
     </div>
-   </div>
-  </div>
-  <div class="icon-type-board" style="margin-top:14px">
-   <div class="icon-board">
-    <div class="demo-label">05 / Product icon family</div>
-    <div class="icon-grid">
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></div>
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="18.5" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7.5 10.5 16M17 7.5 13.5 16M7.5 6h8.5"/></svg><span>Knowledge map</span></div>
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M4 14v6h16v-6"/></svg><span>Upload</span></div>
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span>Notification</span></div>
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg><span>Settings</span></div>
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Bookmark</span></div>
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 16V9h4v7m4 0V5h4v11"/></svg><span>Activity</span></div>
-     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.5 1.8c-1.2 1-2 1.4-2 3M12 17.5v.1"/></svg><span>Help</span></div>
-    </div>
-   </div>
-   <div class="type-board">
-    <div class="demo-label">06 / Typographic hierarchy</div>
-    <div class="type-sample logo"><span class="tag">Brand / display</span>QuTii</div>
-    <div class="type-sample heading"><span class="tag">Heading</span>Explore a topic</div>
-    <div class="type-sample body"><span class="tag">Body</span>Browse related knowledge and perspectives.</div>
-    <div class="type-sample caption"><span class="tag">Caption</span>Supporting information · Secondary label</div>
    </div>
   </div>
  </div>
