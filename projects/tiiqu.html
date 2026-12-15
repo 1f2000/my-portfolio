@@ -24,19 +24,19 @@
 .journey-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start;position:relative;padding:10px 0 6px}
 .journey-track:before{content:"";position:absolute;left:8%;right:8%;top:50px;height:2px;background:linear-gradient(90deg,#c9c7c0,#e2a08f,#c9c7c0);opacity:.8}
 .journey-node{position:relative;z-index:1;min-width:0;padding:0 8px 14px}
-.journey-node:nth-child(1){margin-top:129px}.journey-node:nth-child(2){margin-top:9px}.journey-node:nth-child(3){margin-top:79px}.journey-node:nth-child(4){margin-top:149px}.journey-node:nth-child(5){margin-top:189px}
+.journey-node:nth-of-type(1){margin-top:129px}.journey-node:nth-of-type(2){margin-top:9px}.journey-node:nth-of-type(3){margin-top:79px}.journey-node:nth-of-type(4){margin-top:149px}.journey-node:nth-of-type(5){margin-top:189px}
 .journey-mood{width:78px;height:78px;border-radius:28px 35px 24px 38px;background:#f1d5d0;display:grid;place-items:center;font-size:39px;transform:rotate(-5deg);box-shadow:0 5px 0 rgba(25,25,25,.06);margin-bottom:16px}
-.journey-node:nth-child(2) .journey-mood{background:#dcebc4;transform:rotate(5deg);border-radius:35px 22px 36px 25px}
-.journey-node:nth-child(3) .journey-mood{background:#e7e5df;transform:rotate(-2deg)}
-.journey-node:nth-child(4) .journey-mood{background:#f1d5d0;transform:rotate(4deg);border-radius:24px 38px 28px 35px}
-.journey-node:nth-child(5) .journey-mood{background:#f1d5d0;transform:rotate(-5deg)}
+.journey-node:nth-of-type(2) .journey-mood{background:#dcebc4;transform:rotate(5deg);border-radius:35px 22px 36px 25px}
+.journey-node:nth-of-type(3) .journey-mood{background:#e7e5df;transform:rotate(-2deg)}
+.journey-node:nth-of-type(4) .journey-mood{background:#f1d5d0;transform:rotate(4deg);border-radius:24px 38px 28px 35px}
+.journey-node:nth-of-type(5) .journey-mood{background:#f1d5d0;transform:rotate(-5deg)}
 .journey-stage{font:9px var(--mono);color:var(--muted);letter-spacing:.08em}
 .journey-node h3{font-size:16px;line-height:1.1;margin:7px 0 8px;letter-spacing:-.04em}
 .journey-node p{font-size:12px;line-height:1.45;color:#625f59;margin:0;max-width:190px}
 .emotion{display:inline-flex;align-items:center;gap:6px;font:10px var(--mono);letter-spacing:.02em;margin-top:12px;padding:7px 10px;border-radius:20px;background:#f1d5d0;color:#984d42}
-.journey-node:nth-child(2) .emotion{background:#dcebc4;color:#48612b}
-.journey-node:nth-child(3) .emotion{background:#e7e5df;color:#56534e}
-@media(min-width:801px){.journey-track{padding-bottom:8px}.journey-node:nth-child(2){transform:translateY(-2px)}.journey-node:nth-child(3){transform:translateY(0)}.journey-node:nth-child(1),.journey-node:nth-child(4),.journey-node:nth-child(5){transform:translateY(0)}}
+.journey-node:nth-of-type(2) .emotion{background:#dcebc4;color:#48612b}
+.journey-node:nth-of-type(3) .emotion{background:#e7e5df;color:#56534e}
+@media(min-width:801px){.journey-track{padding-bottom:8px}.journey-node:nth-of-type(2){transform:translateY(-2px)}.journey-node:nth-of-type(3){transform:translateY(0)}.journey-node:nth-of-type(1),.journey-node:nth-of-type(4),.journey-node:nth-of-type(5){transform:translateY(0)}}
 .compare-side{padding:20px;background:#eeede9;border:1px solid #dedcd5;border-radius:18px;min-height:160px;overflow:hidden}
 .compare-side.after{background:#efd0df;border:1px solid rgba(25,25,25,.06);border-radius:18px}
 .compare-side .label{font:9px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#77736c}
@@ -61,7 +61,7 @@
 .thread-demo.clear span{margin:0;background:#fff;color:#604657;border:1px solid rgba(25,25,25,.12)}
 .thread-demo.clear span:nth-child(2){margin-left:12px;width:88%}.thread-demo.clear span:nth-child(3){margin-left:24px;width:76%}
 .finding-card,.demo-block,.rule,.component-showcase,.guide-visual-slot{border-radius:16px}
-@media(max-width:800px){.journey-track{grid-template-columns:1fr;gap:12px;padding-left:4px}.journey-track:before{left:39px;right:auto;top:36px;bottom:36px;width:2px;height:auto}.journey-node,.journey-node:nth-child(n){display:grid;grid-template-columns:78px 1fr;column-gap:15px;align-items:start;margin:0;padding:8px 0}.journey-mood{grid-row:span 4;margin:0}.journey-stage{padding-top:4px}.journey-node h3{margin:5px 0}.journey-node p{max-width:none}.emotion{margin-top:8px;justify-self:start}.comparison{grid-template-columns:1fr}.compare-arrow{transform:rotate(90deg)}}
+@media(max-width:800px){.journey-track{grid-template-columns:1fr;gap:12px;padding-left:4px}.journey-track:before{left:39px;right:auto;top:36px;bottom:36px;width:2px;height:auto}.journey-node,.journey-node:nth-of-type(n){display:grid;grid-template-columns:78px 1fr;column-gap:15px;align-items:start;margin:0;padding:8px 0}.journey-mood{grid-row:span 4;margin:0}.journey-stage{padding-top:4px}.journey-node h3{margin:5px 0}.journey-node p{max-width:none}.emotion{margin-top:8px;justify-self:start}.comparison{grid-template-columns:1fr}.compare-arrow{transform:rotate(90deg)}}
 .research-bottom{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
 .finding-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .finding-card{padding:18px;background:var(--ink);color:var(--paper);min-height:140px}
@@ -135,7 +135,7 @@
 .prototype-screen-content i{height:55px;background:#e8e5df;border-radius:8px}
 .prototype-slot h3{font-size:24px;letter-spacing:-.05em;margin:0 0 6px}
 .prototype-slot p{font-size:12px;color:#765b69;margin:0}
-@media(max-width:800px){.journey-node:nth-child(n){transform:none}.journey-node:nth-child(1){margin-top:0}.journey-node:nth-child(2){margin-top:0}.journey-node:nth-child(3){margin-top:0}.journey-node:nth-child(4){margin-top:0}.journey-node:nth-child(5){margin-top:0}.prototype-slot{padding:26px 16px;min-height:300px}}
+@media(max-width:800px){.journey-node:nth-of-type(n){transform:none}.journey-node:nth-of-type(1){margin-top:0}.journey-node:nth-of-type(2){margin-top:0}.journey-node:nth-of-type(3){margin-top:0}.journey-node:nth-of-type(4){margin-top:0}.journey-node:nth-of-type(5){margin-top:0}.prototype-slot{padding:26px 16px;min-height:300px}}
 /* Latest refinement: semantic journey curve and component specimens */
 .journey-track:before{display:none}
 .journey-track{min-height:430px}
@@ -159,9 +159,9 @@
 .comment-composer .composer-foot small{font:9px var(--mono);color:#98a09b}
 .comment-composer .send{border:0;border-radius:999px;background:#12657b;color:white;padding:9px 18px;font:11px Raleway,sans-serif}
 .guide-status-list{background:#fff;border:1px solid #dedfda;border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:0}
-.guide-status-row{display:grid;grid-template-columns:20px 1fr auto;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eef0ed;font:12px Raleway,sans-serif;color:#354547}
+.guide-status-row{display:grid;grid-template-columns:minmax(112px,auto) 20px 1fr;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eef0ed;font:12px Raleway,sans-serif;color:#354547}
 .guide-status-row:last-child{border-bottom:0}
-.guide-status-row .state-name{font:9px var(--mono);color:#87928d;text-align:right}
+.guide-status-row .state-name{font:9px var(--mono);color:#87928d;text-align:left}
 .guide-status-row .status-mark{width:14px;height:14px;border:1.5px solid #58b9b0;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:9px}
 .guide-status-row.in-progress .status-mark{background:#58b9b0}
 .guide-status-row.finished .status-mark{background:#58b9b0}
@@ -200,8 +200,8 @@
 .priority-card p{font-size:12px;line-height:1.5;color:#625f59;margin:0}
 .priority-card ul{padding-left:16px;margin:12px 0 0}
 .priority-card li{font-size:11px;line-height:1.45;margin:0 0 6px;color:#56534e}
-@media(max-width:800px){.journey-track{min-height:0}.journey-wave{display:none}.journey-node:nth-child(1),.journey-node:nth-child(2),.journey-node:nth-child(3),.journey-node:nth-child(4),.journey-node:nth-child(5){margin-top:0}.journey-node:nth-child(n){transform:none}.icon-type-board,.testing-grid,.priority-grid{grid-template-columns:1fr}}
-</style>
+@media(max-width:800px){.journey-track{min-height:0}.journey-wave{display:none}.journey-node:nth-of-type(1),.journey-node:nth-of-type(2),.journey-node:nth-of-type(3),.journey-node:nth-of-type(4),.journey-node:nth-of-type(5){margin-top:0}.journey-node:nth-of-type(n){transform:none}.icon-type-board,.testing-grid,.priority-grid{grid-template-columns:1fr}}
+.icon-cell svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
 </head>
 <body>
 <header class="shell topbar"><a class="wordmark" href="../">yifan kong<span style="color:var(--orange)">.</span></a><a class="back" href="../#work">← Back to selected work</a></header>
@@ -272,12 +272,12 @@
 </section>
 
 <section class="shell section">
- <div class="section-head"><h2>Test the map<br>before refining it.</h2><p>Before the later redesign, I reviewed feedback from testers using an earlier Knowledge Map model. The concept attracted interest, but its visual language and interaction rules were not consistently understood.</p></div>
+ <div class="section-head"><h2>Test the map<br>before refining it.</h2><p>Before the later redesign, I reviewed feedback from testers using an earlier Knowledge Map model. Testers described the concept as “creative”, “cool” and “engaging”, and most could use it. The gap was the explanation layer: people were often relying on guesswork to understand the map and its interactions.</p></div>
  <div class="testing-section">
   <div class="visual-kicker">Earlier Knowledge Map / usability test findings</div>
   <div class="testing-grid">
    <article class="testing-card"><span class="test-index">01 / FIRST IMPRESSION</span><h3>A mental model was not forming consistently.</h3><p>Testers described the map in different ways — from “knowledge of different topics” to an interconnected mind map. Clarity ratings were split: 2 mostly clear and 2 somewhat unclear; confidence before tasks also varied.</p><blockquote>“What does it show?”</blockquote></article>
-   <article class="testing-card"><span class="test-index">02 / DISCOVERABILITY</span><h3>People were guessing what to click.</h3><p>One tester tried a parent topic, saw no response and did not initially try smaller nodes. Breadcrumbs were also perceived as non-clickable, despite the expectation that they should navigate between levels.</p><blockquote>“What was I supposed to do?”</blockquote></article>
+   <article class="testing-card"><span class="test-index">02 / DISCOVERABILITY</span><h3>People were guessing what to click.</h3><p>One tester tried a parent topic, saw no response and did not initially try smaller nodes. Breadcrumbs looked like location labels rather than interactive navigation, even though testers expected to use them to move back through the hierarchy. This was a perceived affordance problem, not proof that the breadcrumb function itself was disabled.</p><blockquote>“What was I supposed to do?”</blockquote></article>
    <article class="testing-card"><span class="test-index">03 / VISUAL GRAMMAR</span><h3>Shapes and connecting lines needed explanation.</h3><p>Only one tester confidently explained the square → circle → hexagon hierarchy. Others were vague or unsure, and several asked what the connecting lines meant. A persistent legend and contextual tooltips were identified as missing explanation layers.</p></article>
    <article class="testing-card"><span class="test-index">04 / SENSORY COMFORT</span><h3>Visual overload affected comfort as well as clarity.</h3><p>Testers mentioned too many colours, visual clutter and readability. Two neurodiverse testers described colour or sensory discomfort. Requested changes included lower visual density, clearer labels and the ability to focus on one path.</p></article>
   </div>
@@ -297,8 +297,8 @@
  <div style="margin-top:28px">
   <div class="visual-kicker">Prioritised next-iteration opportunities / discussion backlog</div>
   <div class="priority-grid">
-   <article class="priority-card"><span class="priority">P0 / CLARITY FIRST</span><h3>Make the map self-explanatory</h3><p>Help first-time users understand what they are seeing and what to do next.</p><ul><li>Guide: macro area → macro topic → subtopic → node / Q&amp;A.</li><li>Persistent legend, shape tooltips and inline interaction hints.</li><li>Clarify click affordances for parent topics and breadcrumbs.</li><li>Explain zoom, pan, hover and relationship paths; include “Don’t show again”.</li></ul></article>
-   <article class="priority-card"><span class="priority">P1 / REDUCE OVERLOAD</span><h3>Give users control of focus</h3><p>Support different visual comfort needs and make the map easier to scan.</p><ul><li>Expand Focus Mode for macro topic, subtopic and topic views.</li><li>Highlight selected node, neighbours and relevant edges; offer 1-hop / 2-hop radius.</li><li>Show-labels and connected-nodes toggles; node-density control.</li><li>Default, low-saturation and high-contrast themes; improve label collision and readability.</li></ul></article>
+   <article class="priority-card"><span class="priority">P0 / CLARITY FIRST</span><h3>Make the map self-explanatory</h3><p>Help first-time users understand what they are seeing and what to do next.</p><ul><li>Explain the hierarchy: macro area → macro topic → subtopic → node / Q&amp;A.</li><li>Persistent mini legend, shape tooltips and inline copy such as “Tip: click any node to expand”.</li><li>Make parent topics clickable when they look navigational; make breadcrumbs clearly interactive.</li><li>Show how to click, zoom, pan and hover; explain relationship paths and include “Don’t show again”.</li></ul></article>
+   <article class="priority-card"><span class="priority">P1 / REDUCE OVERLOAD</span><h3>Give users control of focus</h3><p>Support different visual comfort needs and make the map easier to scan.</p><ul><li>Bring the existing Subtopic / Topic Focus Mode forward and make Macro Area, Macro Topic and Subtopic view selection more prominent.</li><li>On selection, dim unrelated content and retain the node, neighbours and relevant edges; offer 1-hop / 2-hop radius.</li><li>Add Show labels / Show only connected nodes toggles, a node-density slider, and options to hide toolbars or the legend.</li><li>Offer Default, Low-saturation and High-contrast themes; improve label scaling, collision handling, and search-to-highlight.</li></ul></article>
    <article class="priority-card"><span class="priority">P2 / MEASURE & LEARN</span><h3>Validate task clarity</h3><p>Move from subjective feedback to measurable signals and a repeatable follow-up test.</p><ul><li>Clarify “Show relationships” with an explanatory prompt.</li><li>Track first-click time, zoom / pan, node expansion, breadcrumb clicks, rage clicks and drop-off.</li><li>Repeat the same tasks with onboarding, legend and Focus Mode.</li><li>Target 8–12 testers for the follow-up micro-test.</li></ul></article>
   </div>
  </div>
@@ -351,7 +351,7 @@
    <div class="work-copy">
     <h4>Turn a dense map into a navigable hierarchy.</h4>
     <p>The map could expose up to five visual layers. Users found the visual language and hierarchy difficult to interpret, and interactive elements did not always read as interactive.</p>
-    <p>I focused on making the hierarchy easier to scan: clarifying the relationship between levels, improving clickable affordances and exploring a list-view sidebar as an alternative way to review content.</p>
+    <p>I focused on making the hierarchy easier to scan: simplifying node styles, clarifying the relationship between levels, improving the legend and hover / click affordances, and exploring a list-view sidebar as an alternative way to review content.</p>
     <div class="comparison">
      <div class="compare-side"><span class="label">Before / five visual layers</span><strong>Multiple levels compete</strong><p>Topic, Subtopic, Node, Q&amp;A and deeper content appear within one complex map.</p><div class="structure-stack"><span>Topic</span><span>Subtopic</span><span>Node</span><span>Q&amp;A</span><span>Deep content</span></div></div>
      <div class="compare-arrow">→</div>
@@ -431,11 +431,11 @@
    <div class="demo-block">
     <div class="demo-label">04 / Guide status · Knowledge Map step</div>
     <div class="guide-status-list">
-     <div class="guide-status-row"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">Unfinished</span></div>
-     <div class="guide-status-row in-progress"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">In Progress</span></div>
-     <div class="guide-status-row finished"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">Finished</span></div>
-     <div class="guide-status-row step-progress"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">In Progress (steps)</span></div>
-     <div class="guide-status-row step-unfinished"><span class="status-mark"></span><span>The Knowledge Map</span><span class="state-name">Unfinished (steps)</span></div>
+     <div class="guide-status-row"><span class="state-name">Unfinished</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
+     <div class="guide-status-row in-progress"><span class="state-name">In Progress</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
+     <div class="guide-status-row finished"><span class="state-name">Finished</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
+     <div class="guide-status-row step-progress"><span class="state-name">In Progress (steps)</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
+     <div class="guide-status-row step-unfinished"><span class="state-name">Unfinished (steps)</span><span class="status-mark"></span><span>The Knowledge Map</span></div>
     </div>
    </div>
   </div>
@@ -443,14 +443,14 @@
    <div class="icon-board">
     <div class="demo-label">05 / Product icon family</div>
     <div class="icon-grid">
-     <div class="icon-cell"><b>⌕</b><span>Search</span></div>
-     <div class="icon-cell"><b>◇</b><span>Knowledge map</span></div>
-     <div class="icon-cell"><b>⇧</b><span>Upload</span></div>
-     <div class="icon-cell"><b>♧</b><span>Bookmark</span></div>
-     <div class="icon-cell"><b>♢</b><span>Notification</span></div>
-     <div class="icon-cell"><b>⚙</b><span>Settings</span></div>
-     <div class="icon-cell"><b>＋</b><span>Zoom in</span></div>
-     <div class="icon-cell"><b>?</b><span>Help</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="18.5" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7.5 10.5 16M17 7.5 13.5 16M7.5 6h8.5"/></svg><span>Knowledge map</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M4 14v6h16v-6"/></svg><span>Upload</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span>Notification</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg><span>Settings</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Bookmark</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 16V9h4v7m4 0V5h4v11"/></svg><span>Activity</span></div>
+     <div class="icon-cell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.6 2.6 0 1 1 4.5 1.8c-1.2 1-2 1.4-2 3M12 17.5v.1"/></svg><span>Help</span></div>
     </div>
    </div>
    <div class="type-board">
